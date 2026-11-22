@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Pichard;Justin;;;
+FN:Justin Pichard
+ORG;CHARSET=UTF-8:Dis-moi Oui by Holrï
+TEL;TYPE=CELL,VOICE:+33626779368
+EMAIL;TYPE=INTERNET:Justin.pichard@hotmail.fr
+URL:https://latelierdholri.fr
+item1.URL:https://www.facebook.com/share/1DsKcecsCa/
+item1.X-ABLabel:Facebook
+END:VCARD
