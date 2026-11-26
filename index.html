@@ -2,1604 +2,295 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="o4byhVF1G0yTAKH5Pf1iafm9Yv6HFYmeJNo3gu4imy8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Justin Pichard — Dis-moi Oui by Holrï · L'Atelier d'Holrï</title>
+<meta name="description" content="Deux univers : décoration et organisation de mariages avec Dis-moi Oui by Holrï, créations artisanales et impression 3D avec L'Atelier d'Holrï. Basé à Naves, en Corrèze.">
 <meta name="google-site-verification" content="o4byhVF1G0yTAKH5Pf1iafm9Yv6HFYmeJNo3gu4imy8">
-<meta name="description" content="L'Atelier d'Holrï — Basé à Naves en Corrèze, intervenant en Nouvelle-Aquitaine et sur toute la France. Visualisez votre décoration de mariage en 3D avant fabrication. Officiant de cérémonie laïque & coordination Jour J.">
-<title>Dis-moi Oui by Holrï — Mariage sur mesure, de la décoration à la cérémonie</title>
+<link rel="canonical" href="https://latelierdholri.fr/">
+<meta name="theme-color" content="#FFFDF8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Justin Pichard — Dis-moi Oui by Holrï · L'Atelier d'Holrï">
+<meta property="og:description" content="Mariage sur mesure d'un côté, créations artisanales et impression 3D de l'autre : choisissez votre univers.">
+<meta property="og:url" content="https://latelierdholri.fr/">
+<meta property="og:image" content="https://latelierdholri.fr/terracotta-vert-sauge-08.jpg">
 <style>
-:root {
-  /* Palette solaire — entièrement lumineuse */
-  --ink:    #3D2B1A;          /* Brun chaud — textes principaux */
-  --inkMid: #6B4E35;          /* Brun doré — textes corps */
-  --inkL:   #A08060;          /* Sable doré — textes secondaires */
-  --cream:  #FFFDF8;          /* Blanc solaire — fond principal */
-  --parch:  #FDF5E8;          /* Crème dorée — sections alternées */
-  --warm:   #FAE8CC;          /* Abricot très pâle — sections chaudes */
-  --border: #E8D5B8;          /* Sable — bordures */
-  --gold:   #C4903A;          /* Or soleil — accent principal */
-  --goldL:  #D4A85A;          /* Or clair */
-  --goldP:  #F5E0B8;          /* Or pâle */
-  --sun:    #E8A84A;          /* Soleil — accents vifs */
-  --sunL:   #F5D090;          /* Soleil pâle */
-  --white:  #FFFFFF;
-  --alert:  #B03A2E;
+:root{
+  --ink:#3D2B1A; --inkMid:#6B4E35; --inkL:#8A6D4E;
+  --cream:#FFFDF8; --parch:#FDF5E8; --warm:#FAE8CC; --border:#E8D5B8;
+  --gold:#C4903A; --goldL:#D4A85A; --goldD:#9A6B1F; --white:#FFFFFF;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-body{font-family:'Georgia',serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-tap-highlight-color:transparent;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{font-family:'Helvetica Neue',Arial,sans-serif;color:var(--ink);line-height:1.6;min-height:100vh;
+  background:linear-gradient(180deg,var(--cream) 0%,var(--parch) 55%,var(--warm) 100%);}
 img{display:block;max-width:100%;}
 a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
 
-/* NAV */
-.nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(255,253,248,0.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:0 40px;height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(196,144,58,0.25);}
-.nav-brand{font-family:'Georgia',serif;font-size:17px;color:var(--ink);letter-spacing:0.05em;}
-.nav-brand em{color:var(--goldL);font-style:normal;}
-.nav-links{display:flex;gap:26px;list-style:none;}
-.nav-links a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--inkL);transition:color .2s;}
-.nav-links a:hover{color:var(--goldL);}
-.nav-cta{padding:9px 20px;background:var(--gold);color:var(--white);border-radius:3px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;transition:background .2s;}
-.nav-cta:hover{background:#8A6D3C;}
-.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
-.burger span{display:block;width:22px;height:1.5px;background:var(--inkMid);border-radius:2px;}
-@media(max-width:860px){.nav-links,.nav-cta{display:none;}.burger{display:flex;}.nav{padding:0 24px;}}
+/* ── Barre du haut : nom + bouton contact toujours accessible ── */
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top));
+  background:rgba(255,253,248,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);}
+.topbar-name{font-family:Georgia,serif;font-size:15px;letter-spacing:.04em;white-space:nowrap;}
+.topbar-name em{font-style:normal;color:var(--gold);}
+.contact-pill{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border:1px solid var(--goldD);border-radius:999px;
+  font-size:12px;font-weight:600;color:var(--goldD);background:transparent;white-space:nowrap;transition:background .2s,color .2s;}
+.contact-pill svg{width:14px;height:14px;flex:none;}
+.contact-pill:hover{background:var(--goldD);color:var(--white);}
+@media(max-width:380px){.topbar{justify-content:center;}.topbar-name{display:none;}}
 
-/* ZONE GEO */
-.geo-bar{position:fixed;top:64px;left:0;right:0;z-index:199;background:rgba(0,0,0,0.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,0.1);padding:8px 40px;display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;}
-.geo-item{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:0.1em;color:rgba(255,255,255,0.95);display:flex;align-items:center;gap:7px;text-transform:uppercase;}
-.geo-dot{width:5px;height:5px;border-radius:50%;background:#E8A84A;flex-shrink:0;}
-@media(max-width:600px){.geo-bar{padding:8px 16px;gap:14px;}}
+/* ── Introduction ── */
+.intro{max-width:720px;margin:0 auto;padding:34px 20px 22px;text-align:center;}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--goldD);margin-bottom:12px;}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(28px,6.4vw,44px);line-height:1.15;}
+h1 em{font-style:normal;color:var(--gold);}
+.intro p.lead{margin-top:12px;font-size:15px;color:var(--inkMid);}
+.divider{width:44px;height:1px;background:var(--gold);margin:18px auto 0;opacity:.7;}
 
-/* PROCESSUS CLIENT */
-.processus{background:var(--warm);text-align:center;}
-.proc-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:44px;position:relative;}
-.proc-steps::before{content:'';position:absolute;top:28px;left:0;right:0;height:1px;background:rgba(196,144,58,0.25);z-index:0;}
-.proc-step{padding:0 20px 32px;position:relative;z-index:1;text-align:center;}
-.proc-num{width:56px;height:56px;border-radius:50%;background:var(--warm);border:1px solid rgba(226,213,196,0.35);color:var(--roseL);display:flex;align-items:center;justify-content:center;font-family:'Georgia',serif;font-size:18px;margin:0 auto 18px;position:relative;z-index:2;}
-.proc-icon{position:absolute;top:-8px;right:-8px;font-size:14px;}
-.proc-title{font-family:'Georgia',serif;font-size:15px;color:var(--ink);margin-bottom:8px;}
-.proc-delay{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
-.proc-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--inkMid);line-height:1.6;}
-@media(max-width:600px){.proc-steps::before{display:none;}.proc-step{border-bottom:1px solid rgba(226,213,196,0.12);padding:24px 0;text-align:left;display:flex;gap:16px;align-items:flex-start;}.proc-num{flex-shrink:0;margin:0;width:44px;height:44px;font-size:15px;}}
+/* ── Les deux univers ── */
+.tiles{max-width:1040px;margin:0 auto;padding:6px 16px 44px;display:grid;grid-template-columns:1fr;gap:20px;}
+@media(min-width:820px){.tiles{grid-template-columns:1fr 1fr;gap:28px;padding-bottom:60px;}}
+.tile{position:relative;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--border);border-radius:18px;overflow:hidden;
+  box-shadow:0 6px 24px rgba(92,58,34,.08);transition:transform .25s ease,box-shadow .25s ease;animation:rise .6s ease both;}
+.tile+.tile{animation-delay:.12s;}
+@keyframes rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+.tile-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--parch);}
+@media(min-width:820px){.tile-media{aspect-ratio:4/5;}.tile-atelier .tile-media img{object-position:50% 40%;}}
+.tile-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+.tile-mariage .tile-media img{object-position:50% 52%;}
+/* Le fond blanc du visuel de l'Atelier se fond dans la teinte crème de la carte */
+.tile-atelier .tile-media img{object-position:50% 38%;mix-blend-mode:multiply;}
+@media(hover:hover){
+  .tile:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(92,58,34,.14);}
+  .tile:hover .tile-media img{transform:scale(1.04);}
+}
+.tile-body{padding:20px 18px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;flex:1;}
+.tile-eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--goldD);margin-bottom:8px;}
+.tile-title{font-family:Georgia,serif;font-weight:400;font-size:clamp(24px,5.6vw,30px);line-height:1.15;}
+.tile-title em{font-style:normal;color:var(--gold);}
+.tile-desc{margin-top:10px;font-size:14px;color:var(--inkMid);max-width:34ch;}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px;}
 
-/* BUDGETS sur les cartes formules */
-.f-price{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--goldL);letter-spacing:0.06em;margin-bottom:6px;}
-.f-price strong{font-size:20px;font-family:'Georgia',serif;color:var(--ink);font-weight:400;}
-.f-price-note{font-size:9px;color:var(--inkL);letter-spacing:0.08em;text-transform:uppercase;}
+/* Bouton principal : son ::after couvre toute la carte, qui devient entièrement cliquable */
+.tile-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:3px;
+  background:var(--goldD);color:var(--white);font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;}
+.tile-cta::after{content:"";position:absolute;inset:0;}
+.tile-cta:focus-visible,.btn-outline:focus-visible,.contact-pill:focus-visible,.btn-primary:focus-visible,.btn-text:focus-visible,.modal-close:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+/* Boutons secondaires : placés au-dessus de la zone cliquable de la carte */
+.btn-outline{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border:1px solid var(--goldD);border-radius:3px;
+  color:var(--goldD);font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;background:var(--white);transition:background .2s,color .2s;}
+.btn-outline:hover{background:var(--goldD);color:var(--white);}
+.social{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px;}
 
-/* RÉSEAUX SOCIAUX */
-.social-links{display:flex;justify-content:center;gap:16px;margin-top:28px;flex-wrap:wrap;}
-.social-btn{display:inline-flex;align-items:center;gap:9px;padding:10px 20px;border:1px solid rgba(168,132,74,0.3);border-radius:4px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.5);transition:all .2s;}
-.social-btn:hover{border-color:var(--goldL);color:var(--goldL);}
-.social-btn-icon{font-size:15px;}
+footer{max-width:720px;margin:0 auto;padding:0 20px 34px;text-align:center;font-size:11px;letter-spacing:.06em;color:var(--inkL);}
 
-/* CTA FIXE MOBILE */
-.mobile-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:190;background:var(--gold);color:var(--white);padding:16px 24px;text-align:center;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:0.06em;box-shadow:0 -4px 20px rgba(0,0,0,0.2);cursor:pointer;border:none;width:100%;}
-@media(max-width:860px){.mobile-cta{display:block;}body{padding-bottom:56px;}}
+/* ── Fenêtre « Enregistrer mon contact » ── */
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-end;justify-content:center;background:rgba(30,20,10,.55);
+  opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease;}
+.modal.open{opacity:1;visibility:visible;}
+.modal-card{position:relative;width:100%;max-width:440px;max-height:100%;overflow:auto;background:var(--cream);border-radius:20px 20px 0 0;
+  padding:28px 22px calc(22px + env(safe-area-inset-bottom));text-align:center;box-shadow:0 -10px 40px rgba(0,0,0,.25);transform:translateY(26px);transition:transform .3s ease;}
+.modal.open .modal-card{transform:none;}
+@media(min-width:560px){.modal{align-items:center;}.modal-card{border-radius:20px;margin:16px;}}
+.modal-close{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:transparent;font-size:26px;line-height:1;color:var(--inkL);cursor:pointer;border-radius:50%;}
+.modal-close:hover{color:var(--ink);}
+.monogram{width:60px;height:60px;margin:0 auto 14px;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;
+  font-family:Georgia,serif;font-size:22px;color:var(--goldD);background:var(--parch);}
+.modal h2{font-family:Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;}
+.modal p.sub{margin-top:8px;font-size:14px;color:var(--inkMid);}
+.card-info{margin:16px 0 18px;padding:14px 16px;border:1px solid var(--border);border-radius:10px;background:var(--white);font-size:14px;text-align:left;}
+.card-info strong{display:block;font-family:Georgia,serif;font-weight:400;font-size:17px;}
+.card-info span{display:block;color:var(--inkMid);word-break:break-word;}
+.btn-primary{display:flex;align-items:center;justify-content:center;width:100%;padding:15px 20px;border-radius:3px;background:var(--goldD);color:var(--white);
+  font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;}
+.btn-text{display:block;width:100%;margin-top:6px;padding:13px;border:0;background:transparent;color:var(--inkMid);font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
+.modal-note{margin-top:8px;font-size:11px;color:var(--inkL);}
 
-/* HERO */
-.hero{min-height:100vh;background:var(--warm);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:130px 24px 72px;margin-top:36px;position:relative;overflow:hidden;}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 55%,rgba(196,147,122,0.18) 0%,transparent 58%),radial-gradient(ellipse at 72% 28%,rgba(184,149,106,0.1) 0%,transparent 52%);pointer-events:none;}
-.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;background:rgba(196,147,122,0.12);border:1px solid rgba(196,147,122,0.35);border-radius:20px;margin-bottom:24px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--goldL);letter-spacing:0.06em;}
-.hero-badge-dot{width:6px;height:6px;border-radius:50%;background:var(--sun);flex-shrink:0;animation:pulse 2s ease-in-out infinite;}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
-.hero-eye{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;align-items:center;gap:14px;}
-.hero-eye::before,.hero-eye::after{content:'';flex:1;max-width:36px;height:1px;background:var(--gold);opacity:.5;}
-.hero-title{font-size:clamp(32px,6vw,62px);color:var(--ink);letter-spacing:0.02em;line-height:1.1;margin-bottom:12px;font-weight:400;}
-.hero-title em{color:var(--goldL);font-style:normal;}
-.hero-caption{font-family:'Georgia',serif;font-style:italic;font-size:clamp(15px,2.2vw,19px);color:var(--inkL);margin-bottom:24px;letter-spacing:0.04em;}
-.hero-promise{background:rgba(255,255,255,0.7);border:1px solid rgba(196,144,58,0.3);border-radius:6px;padding:16px 22px;margin-bottom:28px;max-width:540px;display:flex;align-items:center;gap:14px;text-align:left;}
-.hero-promise-icon{font-size:22px;flex-shrink:0;}
-.hero-promise-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);line-height:1.55;}
-.hero-promise-text strong{color:var(--goldL);font-weight:600;}
-.hero-tag{padding:12px 18px;border:1px solid rgba(196,144,58,0.35);border-radius:10px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--inkMid);letter-spacing:0.03em;transition:all .2s;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:12px;text-align:left;}
-.hero-tag:hover{background:var(--gold);border-color:var(--gold);color:var(--white);transform:translateY(-2px);box-shadow:0 6px 20px rgba(196,144,58,0.25);}
-.hero-tag-icon{font-size:22px;flex-shrink:0;}
-.hero-tag-text{display:flex;flex-direction:column;gap:2px;}
-.hero-tag-text strong{font-size:12px;font-weight:600;color:var(--ink);letter-spacing:0.03em;display:block;}
-.hero-tag-text em{font-size:10px;font-style:normal;color:var(--inkL);display:block;}
-.hero-tag:hover .hero-tag-text strong,
-.hero-tag:hover .hero-tag-text em{color:rgba(255,255,255,0.9);}
-.hero-what{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:36px;}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;}
-.btn-primary{padding:14px 34px;background:var(--gold);color:var(--white);border:none;border-radius:3px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.09em;text-transform:uppercase;transition:background .2s;display:inline-block;}
-.btn-primary:hover{background:#8A6D3C;}
-.btn-ghost{padding:13px 32px;background:transparent;color:var(--inkMid);border:1px solid rgba(61,43,26,0.25);border-radius:3px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.09em;text-transform:uppercase;transition:all .2s;display:inline-block;}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold);}
-.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:var(--inkL);display:flex;flex-direction:column;align-items:center;gap:8px;animation:bob 2.6s ease-in-out infinite;}
-@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
-.scroll-line{width:1px;height:32px;background:rgba(196,144,58,0.4);}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));z-index:120;transform:translate(-50%,20px);max-width:min(92vw,420px);
+  padding:12px 18px;border-radius:10px;background:var(--ink);color:var(--white);font-size:13px;text-align:center;opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
 
-/* COMMUN */
-section{padding:80px 24px;}
-.si{max-width:1080px;margin:0 auto;text-align:center;}
-.eye{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;text-align:center;}
-.eye-light{color:var(--gold);}
-h2.st{font-size:clamp(24px,3.8vw,38px);color:var(--ink);line-height:1.2;margin-bottom:16px;font-weight:400;text-align:center;}
-h2.st em{color:var(--gold);font-style:normal;}
-h2.st.light{color:var(--ink);text-align:center;}
-.sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;color:var(--inkMid);line-height:1.78;max-width:580px;text-align:center;margin-left:auto;margin-right:auto;display:block;}
-.sub.light{color:var(--inkMid);text-align:center;}
-.divider{width:44px;height:1px;background:var(--gold);margin:18px auto;opacity:.7;}
-.section-cta{margin-top:44px;display:flex;justify-content:center;}
-.section-cta a,.section-cta button{padding:13px 32px;background:var(--gold);color:var(--white);border:none;border-radius:3px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.09em;text-transform:uppercase;transition:background .2s;display:inline-block;}
-.section-cta a:hover,.section-cta button:hover{background:#9A7A52;}
-
-/* POURQUOI NOUS */
-.pourquoi{background:var(--cream);text-align:center;}
-.pq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:40px;}
-.pq-item{padding:20px 18px;background:var(--white);border:1px solid var(--border);border-radius:6px;display:flex;align-items:flex-start;gap:13px;transition:box-shadow .2s,border-color .2s;}
-.pq-item:hover{border-color:var(--gold);box-shadow:0 4px 18px rgba(184,149,106,0.15);}
-.pq-check{width:24px;height:24px;border-radius:50%;background:var(--gold);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;font-family:'Helvetica Neue',Arial,sans-serif;}
-.pq-label{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--ink);line-height:1.45;}
-.pq-label strong{display:block;font-weight:600;margin-bottom:2px;}
-.pq-label span{color:var(--inkL);font-size:12px;}
-
-/* VISUALISATION */
-.visu{background:var(--parch);text-align:center;}
-.visu-split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
-.visu-steps{margin-top:28px;display:flex;flex-direction:column;gap:18px;}
-.v-step{display:flex;gap:16px;align-items:flex-start;}
-.v-num{width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--white);display:flex;align-items:center;justify-content:center;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;font-weight:700;flex-shrink:0;}
-.v-title{font-family:'Georgia',serif;font-size:15px;color:var(--ink);margin-bottom:3px;}
-.v-desc{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkL);line-height:1.55;}
-.visu-frames{display:flex;flex-direction:column;gap:10px;}
-.visu-frame-label{display:flex;align-items:center;gap:8px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--inkL);margin-bottom:2px;}
-.visu-frame-label::before{content:'';width:20px;height:1px;background:var(--border);}
-.visu-frame{background:var(--parch);border-radius:8px;overflow:hidden;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border:1px solid rgba(168,132,74,0.18);}
-.visu-ph{text-align:center;padding:24px;font-family:'Georgia',serif;font-style:italic;color:rgba(255,255,255,0.28);font-size:13px;line-height:1.6;}
-.visu-ph span{display:block;font-size:30px;margin-bottom:10px;}
-.visu-unique{margin-top:20px;padding:14px 18px;background:rgba(196,147,122,0.08);border:1px solid rgba(196,147,122,0.25);border-radius:5px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--inkMid);line-height:1.6;}
-.visu-unique strong{color:var(--gold);}
-@media(max-width:768px){.visu-split{grid-template-columns:1fr;}}
-
-/* PROMESSE (résumé valeurs) */
-.promise{background:var(--warm);}
-.promise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;margin-top:44px;}
-.p-item{padding:32px 24px;background:rgba(255,255,255,0.6);border:1px solid rgba(196,144,58,0.18);border-radius:6px;transition:background .2s,box-shadow .2s;}
-.p-item:hover{background:var(--white);box-shadow:0 4px 20px rgba(196,144,58,0.12);}
-.p-icon{font-size:24px;margin-bottom:12px;}
-.p-title{font-family:'Georgia',serif;font-size:16px;color:var(--ink);margin-bottom:8px;}
-.p-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);line-height:1.65;}
-
-/* JOUR J */
-.jourj{background:var(--warm);text-align:center;}
-.jourj-pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px;margin-top:44px;margin-bottom:40px;}
-.jp{padding:36px 28px;background:rgba(255,255,255,0.65);border:1px solid rgba(196,144,58,0.2);border-radius:6px;transition:background .2s,border-color .2s,box-shadow .2s;}
-.jp:hover{background:var(--white);border-color:var(--gold);box-shadow:0 4px 20px rgba(196,144,58,0.12);}
-.jp-num{font-family:'Georgia',serif;font-size:38px;color:rgba(226,213,196,0.2);font-style:italic;line-height:1;margin-bottom:14px;}
-.jp-icon{font-size:26px;margin-bottom:10px;}
-.jp-title{font-family:'Georgia',serif;font-size:18px;color:var(--ink);margin-bottom:6px;text-align:center;}
-.jp-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--goldL);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:12px;}
-.jp-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);line-height:1.7;text-align:center;}
-.jp-tag{display:inline-block;margin-top:14px;padding:4px 12px;border:1px solid rgba(196,144,58,0.35);border-radius:12px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--gold);letter-spacing:0.06em;}
-.jourj-bundle{border:1px solid rgba(196,144,58,0.3);border-radius:8px;padding:36px 32px;background:var(--white);display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;}
-.jb-title{font-family:'Georgia',serif;font-size:20px;color:var(--ink);margin-bottom:8px;text-align:center;}
-.jb-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);line-height:1.7;max-width:520px;text-align:center;margin-left:auto;margin-right:auto;}
-.jb-items{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
-.jb-item{padding:5px 12px;background:rgba(196,147,122,0.15);border-radius:12px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--roseL);}
-.jb-cta{display:flex;flex-direction:column;gap:10px;min-width:180px;}
-.jb-btn-main{padding:14px 24px;background:var(--gold);color:var(--white);border:none;border-radius:3px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;transition:background .2s;white-space:nowrap;}
-.jb-btn-main:hover{background:#8A6D3C;}
-.jb-btn-sec{padding:13px 24px;background:transparent;color:var(--inkMid);border:1px solid rgba(61,43,26,0.25);border-radius:3px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:0.07em;text-transform:uppercase;transition:all .2s;white-space:nowrap;}
-.jb-btn-sec:hover{border-color:var(--gold);color:var(--gold);}
-@media(max-width:768px){.jourj-bundle{grid-template-columns:1fr;}.jb-cta{flex-direction:row;flex-wrap:wrap;}}
-
-/* À PROPOS */
-.apropos{background:var(--warm);}
-.apropos-split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
-.apropos-img{aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:rgba(255,255,255,0.04);border:1px solid rgba(226,213,196,0.2);display:flex;align-items:center;justify-content:center;position:sticky;top:84px;}
-.apropos-ph{text-align:center;padding:32px;font-family:'Georgia',serif;font-style:italic;color:var(--inkL);font-size:13px;line-height:1.6;}
-.apropos-ph span{display:block;font-size:42px;margin-bottom:12px;}
-.apropos-content .sub{max-width:100%;margin-bottom:20px;}
-.apropos-sign{font-family:'Georgia',serif;font-style:italic;font-size:22px;color:var(--goldL);margin-top:24px;}
-.apropos-soon{margin-top:24px;padding:20px 22px;border:1px dashed rgba(196,144,58,0.35);border-radius:6px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--inkL);line-height:1.65;font-style:italic;}
-@media(max-width:768px){.apropos-split{grid-template-columns:1fr;}.apropos-img{position:static;}}
-
-/* GALERIE */
-.galerie{background:var(--cream);}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:40px;}
-.g-item{border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:var(--parch);border:1px solid var(--border);cursor:pointer;transition:transform .22s,box-shadow .22s;position:relative;}
-.g-item:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(0,0,0,0.1);}
-.g-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(23,18,13,0.72) 0%,transparent 55%);opacity:0;transition:opacity .2s;display:flex;align-items:flex-end;padding:16px;}
-.g-item:hover .g-overlay{opacity:1;}
-.g-label{font-family:'Georgia',serif;font-style:italic;font-size:14px;color:var(--white);}
-.g-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center;padding:20px;}
-.g-ph-icon{font-size:28px;margin-bottom:8px;opacity:.35;}
-.g-ph-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--inkL);line-height:1.5;}
-
-/* PREUVE SOCIALE */
-.social-proof{background:var(--parch);}
-.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:36px;}
-.sp-slot{border:2px dashed var(--border);border-radius:6px;padding:28px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;background:rgba(255,255,255,0.7);}
-.sp-slot-icon{font-size:26px;opacity:.35;}
-.sp-slot-title{font-family:'Georgia',serif;font-size:14px;color:var(--inkMid);}
-.sp-slot-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--inkL);line-height:1.5;font-style:italic;}
-
-/* FORMULES */
-.formules{background:var(--warm);}
-.formules-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:40px;}
-.f-card{padding:28px 24px;border:1px solid rgba(226,213,196,0.18);border-radius:6px;background:rgba(255,255,255,0.02);transition:border-color .2s,background .2s;position:relative;}
-.f-card:hover{border-color:rgba(226,213,196,0.4);background:rgba(196,147,122,0.07);}
-.f-card.feat{border-color:var(--gold);background:var(--goldP);}
-.f-badge{position:absolute;top:-11px;left:24px;background:var(--gold);color:var(--white);font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;padding:3px 10px;border-radius:2px;}
-.f-name{font-family:'Georgia',serif;font-size:19px;color:var(--ink);margin-bottom:4px;}
-.f-tag{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--gold);letter-spacing:0.06em;margin-bottom:18px;}
-.f-list{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:24px;}
-.f-list li{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--inkMid);display:flex;align-items:flex-start;gap:8px;line-height:1.45;}
-.f-list li::before{content:'—';color:var(--gold);flex-shrink:0;}
-.f-cta{width:100%;padding:11px;cursor:pointer;background:transparent;color:var(--roseL);border:1px solid rgba(226,213,196,0.35);border-radius:3px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;transition:all .2s;}
-.f-cta:hover,.f-card.feat .f-cta{background:var(--gold);border-color:var(--gold);color:var(--white);}
-
-/* BOUTON CALENDLY */
-.calendly-btn {
-  display:inline-flex; align-items:center; gap:10px;
-  padding:15px 32px; background:var(--gold); color:var(--white);
-  border:none; border-radius:3px; cursor:pointer;
-  font-family:'Helvetica Neue',Arial,sans-serif;
-  font-size:13px; font-weight:600; letter-spacing:0.06em;
-  transition:background .2s; text-transform:uppercase;
-}
-.calendly-btn:hover { background:#9A7A52; }
-.calendly-btn-icon { font-size:17px; }
-.rdv-or {
-  display:flex; align-items:center; gap:16px;
-  margin:24px 0; font-family:'Helvetica Neue',Arial,sans-serif;
-  font-size:10px; letter-spacing:0.14em; text-transform:uppercase;
-  color:var(--inkL);
-}
-.rdv-or::before,.rdv-or::after {
-  content:''; flex:1; height:1px; background:var(--border);
-}
-.calendly-block {
-  background:var(--goldP); border:1px solid rgba(196,144,58,0.25);
-  border-radius:6px; padding:22px 22px 20px;
-  text-align:center; margin-bottom:20px;
-}
-.calendly-block-title {
-  font-family:'Georgia',serif; font-size:16px;
-  color:var(--ink); margin-bottom:6px;
-}
-.calendly-block-sub {
-  font-family:'Helvetica Neue',Arial,sans-serif; font-size:12px;
-  color:var(--inkL); margin-bottom:16px; line-height:1.55;
-}
-
-/* RDV */
-.rdv{background:var(--parch);}
-.rdv-split{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start;}
-.rdv-values{display:flex;flex-direction:column;gap:12px;margin-top:20px;}
-.rdv-val{display:flex;align-items:center;gap:12px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);}
-.rdv-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;}
-.form-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:32px 28px;box-shadow:0 4px 24px rgba(92,58,34,0.08);}
-.fc-title{font-family:'Georgia',serif;font-size:19px;color:var(--ink);margin-bottom:4px;}
-.fc-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--inkL);margin-bottom:22px;}
-.fg{margin-bottom:14px;}
-.fl{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--inkL);display:block;margin-bottom:5px;}
-.fl .req{color:var(--gold);}
-.fi,.fta{width:100%;padding:12px 14px;border:1.5px solid var(--border);border-radius:5px;font-size:14px;font-family:'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--white);outline:none;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;}
-.fi:focus,.fta:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(168,132,74,0.1);}
-.fi.err{border-color:var(--alert);}
-.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.fta{resize:none;height:80px;line-height:1.5;}
-.ferr{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--alert);margin-top:3px;display:none;}
-.ferr.on{display:block;}
-.fchips{display:flex;flex-wrap:wrap;gap:7px;}
-.fchip{padding:6px 13px;border:1.5px solid var(--border);border-radius:16px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--inkMid);background:var(--white);cursor:pointer;transition:all .15s;user-select:none;}
-.fchip:active{transform:scale(0.96);}
-.fchip.on{background:var(--gold);border-color:var(--gold);color:var(--white);font-weight:600;}
-.fsub{width:100%;padding:15px;background:var(--gold);color:var(--white);border:none;border-radius:5px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:600;letter-spacing:0.05em;transition:background .2s;margin-top:8px;}
-.fsub:hover{background:#8A6D3C;}
-.frgpd{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--inkL);line-height:1.5;margin-top:10px;text-align:center;}
-.fload{display:none;align-items:center;justify-content:center;gap:8px;padding:14px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkL);}
-.fload.on{display:flex;}
-.spinner{width:18px;height:18px;border-radius:50%;border:2px solid var(--border);border-top-color:var(--gold);animation:spin .7s linear infinite;}
-@keyframes spin{to{transform:rotate(360deg)}}
-.fok{display:none;text-align:center;padding:24px 0;}
-.fok.on{display:block;}
-.fok-icon{font-size:38px;margin-bottom:12px;}
-.fok-title{font-family:'Georgia',serif;font-size:18px;color:var(--ink);margin-bottom:8px;}
-.fok-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);line-height:1.65;}
-@media(max-width:768px){.rdv-split{grid-template-columns:1fr;}.f2{grid-template-columns:1fr;}}
-
-/* FAQ */
-.faq{background:var(--cream);}
-.faq-list{display:flex;flex-direction:column;gap:0;margin-top:36px;max-width:760px;}
-.faq-item{border-bottom:1px solid var(--border);}
-.faq-q{display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer;font-family:'Georgia',serif;font-size:15px;color:var(--ink);user-select:none;gap:16px;}
-.faq-q:hover{color:var(--gold);}
-.faq-icon{width:26px;height:26px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:'Helvetica Neue',Arial,sans-serif;font-size:16px;color:var(--gold);flex-shrink:0;transition:transform .2s,background .2s;}
-.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--gold);color:var(--white);border-color:var(--gold);}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;color:var(--inkMid);line-height:1.75;}
-.faq-item.open .faq-a{max-height:300px;padding-bottom:18px;}
-
-/* À PROPOS ENRICHI */
-.apropos-quote{font-family:'Georgia',serif;font-style:italic;font-size:clamp(18px,3vw,26px);color:var(--gold);line-height:1.4;margin:28px 0;padding-left:20px;border-left:2px solid rgba(196,144,58,0.5);}
-.apropos-block{margin-bottom:22px;}
-.apropos-block-title{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
-.apropos-highlight{background:rgba(196,144,58,0.06);border:1px solid rgba(196,144,58,0.2);border-radius:6px;padding:20px 22px;margin:24px 0;font-family:'Georgia',serif;font-style:italic;font-size:15px;color:var(--inkMid);line-height:1.7;}
-.apropos-cta-block{margin-top:32px;padding:24px;background:rgba(196,144,58,0.07);border:1px solid rgba(196,144,58,0.2);border-radius:6px;}
-.apropos-cta-title{font-family:'Georgia',serif;font-size:17px;color:var(--ink);margin-bottom:8px;}
-.apropos-cta-text{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);line-height:1.65;margin-bottom:16px;}
-.apropos-btn{display:inline-block;padding:12px 28px;background:var(--gold);color:var(--white);border-radius:3px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.09em;text-transform:uppercase;transition:background .2s;cursor:pointer;border:none;}
-.apropos-btn:hover{background:#9A7A52;}
-
-.presta-tier-badge{margin-top:6px;display:inline-block;padding:3px 10px;background:rgba(196,144,58,0.1);border:1px solid rgba(196,144,58,0.3);border-radius:10px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--gold);letter-spacing:0.04em;}
-
-/* SÉLECTEUR PRESTATIONS */
-.presta-selector{margin-top:48px;}
-.presta-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-bottom:24px;}
-.presta-col{border:1px solid var(--border);border-radius:6px;overflow:hidden;cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s;background:var(--white);user-select:none;}
-.presta-col:hover{border-color:var(--gold);box-shadow:0 4px 20px rgba(196,144,58,0.12);}
-.presta-col.selected{border-color:var(--gold);background:rgba(184,149,106,0.07);}
-.presta-col-header{padding:20px 20px 16px;border-bottom:1px solid rgba(168,132,74,0.1);position:relative;}
-.presta-col.selected .presta-col-header{border-bottom-color:rgba(168,132,74,0.25);}
-.presta-check{position:absolute;top:14px;right:14px;width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(196,147,122,0.3);display:flex;align-items:center;justify-content:center;font-size:11px;color:transparent;transition:all .2s;background:transparent;}
-.presta-col.selected .presta-check{background:var(--gold);border-color:var(--gold);color:var(--white);}
-.presta-col-icon{font-size:24px;margin-bottom:10px;}
-.presta-col-title{font-family:'Georgia',serif;font-size:17px;color:var(--ink);margin-bottom:4px;}
-.presta-col-tagline{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--goldL);letter-spacing:0.08em;text-transform:uppercase;}
-.presta-col-body{padding:16px 20px;}
-.presta-tier{padding:10px 0;border-bottom:1px solid rgba(168,132,74,0.08);}
-.presta-tier:last-child{border-bottom:none;}
-.presta-tier-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;}
-.presta-tier-name{font-family:'Georgia',serif;font-size:13px;color:var(--ink);}
-.presta-tier-price{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--goldL);font-weight:600;white-space:nowrap;}
-.presta-tier-desc{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--inkL);line-height:1.45;}
-/* Sous-sélecteur de niveau */
-.presta-level-select{display:none;margin-top:14px;padding-top:14px;border-top:1px solid rgba(168,132,74,0.15);}
-.presta-col.selected .presta-level-select{display:block;}
-.presta-level-label{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
-.presta-level-opts{display:flex;flex-direction:column;gap:6px;}
-.presta-level-opt{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid rgba(168,132,74,0.15);border-radius:4px;cursor:pointer;transition:all .15s;}
-.presta-level-opt:hover{border-color:rgba(168,132,74,0.35);}
-.presta-level-opt.active{border-color:var(--gold);background:rgba(168,132,74,0.08);}
-.presta-level-opt input[type=radio]{accent-color:var(--gold);flex-shrink:0;}
-.presta-level-opt-info{flex:1;}
-.presta-level-opt-name{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--ink);}
-.presta-level-opt-price{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--gold);}
-/* Récap & total */
-.presta-recap{border:1px solid rgba(184,149,106,0.3);border-radius:6px;padding:20px 24px;background:rgba(184,149,106,0.05);display:none;}
-.presta-recap.visible{display:block;}
-.presta-recap-title{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
-.presta-recap-lines{display:flex;flex-direction:column;gap:8px;margin-bottom:14px;}
-.presta-recap-line{display:flex;justify-content:space-between;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--inkMid);}
-.presta-recap-line span:last-child{color:var(--goldL);}
-.presta-recap-divider{height:1px;background:rgba(168,132,74,0.2);margin:12px 0;}
-.presta-recap-total{display:flex;justify-content:space-between;align-items:baseline;}
-.presta-recap-total-label{font-family:'Georgia',serif;font-size:15px;color:var(--ink);}
-.presta-recap-total-price{font-family:'Georgia',serif;font-size:22px;color:var(--gold);}
-.presta-recap-note{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--inkL);margin-top:8px;}
-.presta-bundle-badge{display:inline-block;padding:3px 10px;background:rgba(196,147,122,0.15);border-radius:12px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--rose);margin-top:8px;}
-.presta-cta-row{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap;}
-.presta-cta-main{flex:1;padding:13px;background:var(--gold);color:var(--white);border:none;border-radius:3px;cursor:pointer;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;transition:background .2s;min-width:160px;}
-.presta-cta-main:hover{background:#8A6D3C;}
-@media(max-width:768px){.presta-cols{grid-template-columns:1fr;gap:8px;}.presta-cta-row{flex-direction:column;}}
-
-/* FOOTER */
-.footer{background:var(--parch);padding:48px 24px 32px;text-align:center;}
-.ft-logo{font-family:'Georgia',serif;font-size:20px;color:var(--ink);letter-spacing:0.05em;margin-bottom:6px;}
-.ft-logo em{color:var(--goldL);font-style:normal;}
-.ft-tag{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:var(--inkL);letter-spacing:0.1em;margin-bottom:24px;}
-.ft-social{display:flex;justify-content:center;gap:22px;margin-bottom:24px;}
-.ft-social a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--inkL);transition:color .2s;display:flex;align-items:center;gap:6px;}
-.ft-social a:hover{color:var(--goldL);}
-.ft-div{width:40px;height:1px;background:rgba(196,144,58,0.4);margin:0 auto 18px;}
-.ft-legal{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:var(--inkL);letter-spacing:0.06em;}
-
-/* ── HERO DIAPORAMA & GLASSMORPHISM ── */
-.hero {
-  position: relative;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 130px 24px 72px;
-  overflow: hidden;
-  background: var(--warm);
-}
-
-.hero-slideshow {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-}
-
-.hero-slideshow .slide {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transition: opacity 1.5s ease-in-out;
-}
-
-.hero-slideshow .slide.active {
-  opacity: 1;
-}
-
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(20, 15, 10, 0.45);
-  z-index: 2;
-  pointer-events: none;
-}
-
-.hero > *:not(.hero-slideshow):not(.hero-overlay) {
-  position: relative;
-  z-index: 3;
-}
-
-/* Titre et sous-titre sur fond sombre */
-.hero-title {
-  color: #FFFFFF !important;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
-}
-.hero-title em {
-  color: var(--sunL) !important;
-  font-style: normal;
-}
-.hero-caption {
-  color: rgba(255,255,255,0.9) !important;
-}
-.hero-eye {
-  color: var(--goldL) !important;
-}
-.hero-badge {
-  background: rgba(255,255,255,0.15) !important;
-  border-color: rgba(255,255,255,0.3) !important;
-  color: rgba(255,255,255,0.9) !important;
-}
-
-/* Cartes glassmorphism */
-.hero-tag {
-  background: rgba(255,255,255,0.15) !important;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,0.3) !important;
-  color: #FFFFFF !important;
-}
-.hero-tag-text strong {
-  color: #FFFFFF !important;
-}
-.hero-tag-text em {
-  color: rgba(255,255,255,0.8) !important;
-}
-.hero-tag:hover {
-  background: var(--gold) !important;
-  border-color: var(--gold) !important;
-}
-
-/* Bouton ghost sur fond sombre */
-.btn-ghost {
-  color: #FFFFFF !important;
-  border-color: rgba(255,255,255,0.5) !important;
-  background: rgba(255,255,255,0.08) !important;
-}
-.btn-ghost:hover {
-  border-color: var(--goldL) !important;
-  color: var(--goldL) !important;
-  background: transparent !important;
-}
-
-/* Scroll hint */
-.scroll-hint {
-  color: rgba(255,255,255,0.6) !important;
-}
-
-
-/* ── GALERIES PAR THÈME ── */
-.themes-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 28px;
-  margin-top: 40px;
-}
-
-/* Card principale du thème */
-.theme-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  overflow: hidden;
-  transition: box-shadow .25s, transform .25s;
-  cursor: pointer;
-}
-.theme-card:hover {
-  box-shadow: 0 12px 40px rgba(61,43,26,0.12);
-  transform: translateY(-3px);
-}
-
-/* Photo de couverture */
-.theme-cover {
-  position: relative;
-  aspect-ratio: 4/3;
-  overflow: hidden;
-  background: var(--parch);
-}
-.theme-cover img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform .4s ease;
-}
-.theme-card:hover .theme-cover img {
-  transform: scale(1.04);
-}
-.theme-cover-label {
-  position: absolute;
-  bottom: 0; left: 0; right: 0;
-  background: linear-gradient(transparent, rgba(30,20,10,0.65));
-  padding: 28px 16px 14px;
-  font-family: 'Georgia', serif;
-  font-size: 17px;
-  color: var(--white);
-  letter-spacing: 0.02em;
-}
-.theme-cover-placeholder {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  color: var(--inkL);
-  font-family: 'Helvetica Neue', Arial, sans-serif;
-  font-size: 12px;
-}
-
-/* Infos + mini-galerie dans la card */
-.theme-body {
-  padding: 18px 20px 16px;
-}
-.theme-desc {
-  font-family: 'Helvetica Neue', Arial, sans-serif;
-  font-size: 12px;
-  color: var(--inkMid);
-  line-height: 1.65;
-  margin-bottom: 14px;
-}
-.theme-mini-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 4px;
-  border-radius: 5px;
-  overflow: hidden;
-}
-.theme-mini-img {
-  aspect-ratio: 1;
-  overflow: hidden;
-  background: var(--parch);
-  cursor: zoom-in;
-}
-.theme-mini-img img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform .3s;
-}
-.theme-mini-img:hover img { transform: scale(1.08); }
-.theme-mini-ph {
-  width: 100%; height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 18px;
-  opacity: .3;
-  background: var(--parch);
-  aspect-ratio: 1;
-}
-.theme-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 12px 20px 14px;
-  border-top: 1px solid var(--border);
-  font-family: 'Helvetica Neue', Arial, sans-serif;
-  font-size: 10px;
-  color: var(--inkL);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.theme-count { color: var(--gold); font-weight: 600; }
-.theme-cta {
-  font-size: 10px;
-  color: var(--gold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  cursor: pointer;
-  background: none;
-  border: none;
-  font-family: 'Helvetica Neue', Arial, sans-serif;
-}
-
-/* ── LIGHTBOX ── */
-.lightbox {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  background: rgba(10, 8, 5, 0.92);
-  align-items: center;
-  justify-content: center;
-  backdrop-filter: blur(4px);
-}
-.lightbox.open { display: flex; }
-.lightbox img {
-  max-width: 90vw;
-  max-height: 88vh;
-  object-fit: contain;
-  border-radius: 4px;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-}
-.lightbox-close {
-  position: absolute;
-  top: 20px; right: 24px;
-  font-size: 28px;
-  color: rgba(255,255,255,0.7);
-  cursor: pointer;
-  background: none;
-  border: none;
-  line-height: 1;
-  transition: color .2s;
-}
-.lightbox-close:hover { color: var(--goldL); }
-.lightbox-nav {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 32px;
-  color: rgba(255,255,255,0.6);
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 12px;
-  transition: color .2s;
-}
-.lightbox-nav:hover { color: var(--goldL); }
-.lightbox-prev { left: 16px; }
-.lightbox-next { right: 16px; }
-.lightbox-caption {
-  position: absolute;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  color: rgba(255,255,255,0.75);
-  font-family: 'Georgia', serif;
-  font-style: italic;
-  font-size: 14px;
-  white-space: nowrap;
-}
-
-@media(max-width: 600px) {
-  .themes-grid { grid-template-columns: 1fr; gap: 20px; }
-  .theme-mini-grid { grid-template-columns: repeat(3, 1fr); }
-}
-
-
-/* ── DIAPORAMA INLINE ── */
-.inline-slideshow {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 4/3;
-  border-radius: 8px;
-  overflow: hidden;
-  background: var(--parch);
-}
-.inline-slide {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0;
-  transition: opacity 1.5s ease-in-out;
-}
-.inline-slide.active { opacity: 1; }
-
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
 </style>
-<!-- Calendly popup -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" defer></script>
 </head>
 <body>
 
-<!-- CTA FIXE MOBILE -->
-<button class="mobile-cta" onclick="openCalendly()">
-  🗓 Choisir mon créneau — Gratuit &amp; sans engagement
-</button>
+<header class="topbar">
+  <span class="topbar-name">Justin <em>Pichard</em></span>
+  <!-- Bouton discret, toujours accessible : ouvre directement la fiche contact -->
+  <a class="contact-pill" href="justin-pichard.vcf" type="text/vcard" data-save-contact>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+    Enregistrer mon contact
+  </a>
+</header>
 
-<!-- NAV -->
-<nav class="nav">
-  <div class="nav-brand">Dis-moi Oui <em>by Holrï</em></div>
-  <ul class="nav-links">
-    <li><a href="#jourj">Jour J</a></li>
-    <li><a href="#visu">Prestations</a></li>
-    <li><a href="#formules">Formules</a></li>
-    <li><a href="#apropos">À propos</a></li>
-    <li><a href="#rdv">Contact</a></li>
-  </ul>
-  <a href="#rdv" class="nav-cta">Prendre rendez-vous</a>
-  <div class="burger" onclick="toggleNav()"><span></span><span></span><span></span></div>
-</nav>
-
-<!-- BARRE GÉOGRAPHIQUE -->
-<div class="geo-bar">
-  <div class="geo-item"><div class="geo-dot"></div>Basé à Naves, Corrèze (19)</div>
-  <div class="geo-item"><div class="geo-dot"></div>Corrèze &amp; Nouvelle-Aquitaine</div>
-  <div class="geo-item"><div class="geo-dot"></div>Interventions sur toute la France</div>
-</div>
-
-<!-- HERO -->
-<section class="hero" id="top">
-<div class="hero-slideshow">
-  <div class="slide active" style="background-image:url('1785151648632.png');"></div>
-  <div class="slide" style="background-image:url('1000048812.png');"></div>
-  <div class="slide" style="background-image:url('1000051366.png');"></div>
-  <div class="slide" style="background-image:url('sunset-corail-cover.jpg');"></div>
-</div>
-<div class="hero-overlay"></div>
-  <div class="hero-badge">
-    <div class="hero-badge-dot"></div>
-    Concept unique · Visualisation 3D avant fabrication
-  </div>
-  <div class="hero-eye">Dis-moi Oui by Holrï · Créations sur mesure</div>
-  <h1 class="hero-title">
-    De la décoration à la cérémonie —<br><em>tout à votre image.</em>
-  </h1>
-  <p class="hero-caption">Un seul professionnel. Un mariage entièrement à votre image.</p>
-  <div class="hero-what">
-    <a href="#visu" class="hero-tag">
-      <span class="hero-tag-icon">🎨</span>
-      <span class="hero-tag-text"><strong>Décoration & Visualisation 3D</strong><em>Conçue, modélisée, validée avant fabrication</em></span>
-    </a>
-    <a href="#jourj" class="hero-tag">
-      <span class="hero-tag-icon">🎙</span>
-      <span class="hero-tag-text"><strong>Officiant de cérémonie</strong><em>Une cérémonie laïque sur mesure</em></span>
-    </a>
-    <a href="#jourj" class="hero-tag">
-      <span class="hero-tag-icon">🗂</span>
-      <span class="hero-tag-text"><strong>Coordination Jour J</strong><em>Vous profitez. Je gère.</em></span>
-    </a>
-  </div>
-  <div class="hero-btns">
-    <button class="btn-primary calendly-btn" onclick="openCalendly()" style="display:inline-flex;align-items:center;gap:9px;">
-      <span>🗓</span> Choisir mon créneau
-    </button>
-    <a href="#visu" class="btn-ghost">Découvrir la visualisation 3D</a>
-  </div>
-  <div class="scroll-hint"><div class="scroll-line"></div>Découvrir</div>
-</section>
-
-
-<!-- ═══ JOUR J INTÉGRAL — remonté ═══ -->
-<section class="jourj" id="jourj">
-  <div class="si">
-    <h2 class="st light" style="max-width:640px;margin-left:auto;margin-right:auto;text-align:center;">Pourquoi choisir trois prestataires…<br><em>quand une seule personne peut porter votre vision ?</em></h2>
+<main>
+  <section class="intro">
+    <p class="eyebrow">Bienvenue</p>
+    <h1>Deux univers,<br><em>une même envie de créer.</em></h1>
+    <p class="lead">Choisissez celui qui vous intéresse.</p>
     <div class="divider"></div>
-    <p class="sub light" style="margin-bottom:36px;">Du premier échange au dernier slow, je suis votre unique interlocuteur. Une cohérence totale. Un seul déplacement facturé. Zéro coordination à gérer.</p>
-    <div class="jourj-pillars">
-      <div class="jp">
-        <div class="jp-icon">🎨</div>
-        <div class="jp-title">Décoration sur mesure</div>
-        <div class="jp-text">Centres de table, chevalets, vases, compositions florales, figurines — modélisés en 3D, validés par vous, fabriqués à la main.</div>
-        <span class="jp-tag">Devis séparé possible</span>
-      </div>
-      <div class="jp">
-        <div class="jp-icon">🎙</div>
-        <div class="jp-title">Officiant de cérémonie</div>
-        <div class="jp-text">Je rédige et anime votre cérémonie laïque. Je connais déjà votre histoire — pas besoin de tout réexpliquer à un nouvel interlocuteur.</div>
-        <span class="jp-tag">Devis séparé possible</span>
-      </div>
-      <div class="jp">
-        <div class="jp-icon">🗂</div>
-        <div class="jp-title">Coordination Jour J</div>
-        <div class="jp-text">Rétroplanning, prestataires, imprévus — je gère tout en coulisses. Vous, vous souriez.</div>
-        <span class="jp-tag">Devis séparé possible</span>
-      </div>
-    </div>
-    <div class="jourj-bundle">
-      <div>
-        <div class="jb-title">Jour J Intégral — <em style="color:var(--goldL);font-style:normal;">l'expérience complète</em></div>
-        <div class="jb-text">Trois expertises. Un seul professionnel. Une seule vision. Et une seule facture — là où trois prestataires séparés vous factureraient chacun leurs frais de déplacement et leur temps de présence. Avec moi, tout est inclus dans un seul devis.</div>
-        <div class="jb-items">
-          <span class="jb-item">✦ Décoration &amp; 3D</span>
-          <span class="jb-item">🎙 Cérémonie laïque</span>
-          <span class="jb-item">🗂 Coordination</span>
-        </div>
-      </div>
-      <div class="jb-cta">
-        <button class="jb-btn-main" onclick="scrollRdv('Jour J Intégral')">Découvrir le bundle</button>
-        <button class="jb-btn-sec" onclick="scrollRdv('Prestation seule')">Prestation seule</button>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ═══ PRESTATIONS DÉTAILLÉES — accordion ═══ -->
-<section class="visu" id="visu">
-  <div class="si">
-    <!-- DÉCORATION -->
-    <div class="visu-split" style="margin-top:16px;">
-      <div>
-        <div class="eye">Décoration &amp; Visualisation 3D</div>
-        <h2 class="st">Vous voyez votre mariage<br><em>avant le grand jour.</em></h2>
-        <div class="divider"></div>
-        <p class="sub">Vous imaginez, je modélise en 3D, vous validez — puis je fabrique à la main. Centres de table, chevalets, vases, compositions florales, figurines de couple. Rien de standard. Tout pour vous.</p>
-        <div class="visu-steps" style="margin-top:20px;">
-          <div class="v-step"><div class="v-num">1</div><div><div class="v-title">Vous partagez votre vision</div><div class="v-desc">Ambiance, couleurs, style — chaque détail est noté.</div></div></div>
-          <div class="v-step"><div class="v-num">2</div><div><div class="v-title">Vous recevez votre rendu 3D</div><div class="v-desc">Vous ajustez jusqu'à ce que ce soit parfait.</div></div></div>
-          <div class="v-step"><div class="v-num">3</div><div><div class="v-title">Vous validez — je fabrique</div><div class="v-desc">Livraison ou installation selon votre formule.</div></div></div>
-        </div>
-        <div class="section-cta" style="justify-content:flex-start;margin-top:24px;"><a href="#formules">Voir les formules →</a></div>
+  <section class="tiles" aria-label="Choisir un univers">
+
+    <!-- ═══ UNIVERS 1 : MARIAGE — la carte entière mène à mariage.html ═══ -->
+    <article class="tile tile-mariage">
+      <div class="tile-media">
+        <img src="terracotta-vert-sauge-08.jpg" width="900" height="1351" alt="Figurine de mariés éclairée par le coucher du soleil sur une table décorée">
       </div>
-      <div class="visu-frames">
-        <div class="inline-slideshow" id="deco-slideshow">
-          <img class="inline-slide active" src="terracotta-vert-sauge-08.jpg" alt="Figurine de couple">
-          <img class="inline-slide" src="terracotta-vert-sauge-09.jpg" alt="Lanternes diverses">
-          <img class="inline-slide" src="terracotta-vert-sauge-10.jpg" alt="Bougeoir vert sauge">
-          <img class="inline-slide" src="terracotta-vert-sauge-11.jpg" alt="Assiette et rond de serviette">
-          <img class="inline-slide" src="terracotta-vert-sauge-12.jpg" alt="Rond de serviette">
-          <img class="inline-slide" src="terracotta-vert-sauge-13.jpg" alt="Rond de serviette oiseau">
-          <img class="inline-slide" src="terracotta-vert-sauge-14.jpg" alt="Détail oiseau">
+      <div class="tile-body">
+        <p class="tile-eyebrow">Mariage</p>
+        <h2 class="tile-title">Dis-moi Oui <em>by Holrï</em></h2>
+        <p class="tile-desc">Décoration sur mesure, cérémonie laïque et organisation du Jour J.</p>
+        <div class="actions">
+          <a class="tile-cta" href="mariage.html">Découvrir le site mariage <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="social" aria-label="Réseaux sociaux de Dis-moi Oui by Holrï">
+          <li><a class="btn-outline" href="https://www.facebook.com/share/1DsKcecsCa/" target="_blank" rel="noopener">Facebook <span aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-outline" href="https://www.instagram.com/dismoiouibyholri?knvt=MXI4NDF5bm9hMjF6Yg==" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ═══ UNIVERS 2 : L'ATELIER — la carte entière mène à Instagram ; TikTok a son propre bouton ═══ -->
+    <article class="tile tile-atelier">
+      <div class="tile-media">
+        <img src="atelier-holri.jpg" width="843" height="1264" alt="Illustration d'un artisan sculptant une pierre ornée de gemmes, devant l'enseigne « L'atelier d'Holrï »">
+      </div>
+      <div class="tile-body">
+        <p class="tile-eyebrow">Créations &amp; impression 3D</p>
+        <h2 class="tile-title">L'Atelier <em>d'Holrï</em></h2>
+        <p class="tile-desc">Créations artisanales, impression 3D, objets personnalisés et créations geek.</p>
+        <div class="actions">
+          <a class="tile-cta" href="https://www.instagram.com/latelierdholri?exln=cmdlNWx5NnhidDdn" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+          <a class="btn-outline" href="https://www.tiktok.com/@latelier.dholr?_r=1&amp;_t=ZN-9BEbEkeCSPu" target="_blank" rel="noopener">TikTok <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </div>
-    <div style="height:1px;background:var(--border);margin:56px 0;"></div>
-    <!-- OFFICIANT -->
-    <div class="visu-split">
-      <div>
-        <div class="eye">Officiant de cérémonie laïque</div>
-        <h2 class="st">Une cérémonie construite<br><em>autour de votre histoire.</em></h2>
-        <div class="divider"></div>
-        <p class="sub">Je rédige et anime votre cérémonie — avec éloquence, émotion, et une présence habillée dans le thème de votre mariage pour une cohérence visuelle totale.</p>
-        <div class="visu-steps" style="margin-top:20px;">
-          <div class="v-step"><div class="v-num">1</div><div><div class="v-title">On raconte votre histoire</div><div class="v-desc">Un échange approfondi sur ce qui vous unit.</div></div></div>
-          <div class="v-step"><div class="v-num">2</div><div><div class="v-title">Je rédige votre cérémonie</div><div class="v-desc">Ajustements jusqu'à ce que chaque mot vous ressemble.</div></div></div>
-          <div class="v-step"><div class="v-num">3</div><div><div class="v-title">Je l'anime le Jour J</div><div class="v-desc">Répétition, timing, présence totale.</div></div></div>
-        </div>
-        <div class="section-cta" style="justify-content:flex-start;margin-top:24px;"><a href="#formules">Voir les formules →</a></div>
-      </div>
-      <div style="display:flex;align-items:center;"><div class="visu-frame" style="width:100%;aspect-ratio:3/4;"><div class="visu-ph"><span>🎙</span>Photo à venir</div></div></div>
-    </div>
-    <div style="height:1px;background:var(--border);margin:56px 0;"></div>
-    <!-- COORDINATION -->
-    <div class="visu-split">
-      <div>
-        <div class="eye">Coordination Jour J</div>
-        <h2 class="st">Vous profitez.<br><em>Je coordonne tout.</em></h2>
-        <div class="divider"></div>
-        <p class="sub">Rétroplanning, prestataires, imprévus — je gère tout en coulisses. Le Jour J, vous n'avez qu'une seule chose à faire : vivre le moment.</p>
-        <div class="visu-steps" style="margin-top:20px;">
-          <div class="v-step"><div class="v-num">1</div><div><div class="v-title">Rétroplanning détaillé</div><div class="v-desc">Chaque minute de votre journée est planifiée.</div></div></div>
-          <div class="v-step"><div class="v-num">2</div><div><div class="v-title">Liaison prestataires</div><div class="v-desc">Je suis leur unique interlocuteur le Jour J.</div></div></div>
-          <div class="v-step"><div class="v-num">3</div><div><div class="v-title">Gestion des imprévus</div><div class="v-desc">Je gère en coulisses. Vous, vous souriez.</div></div></div>
-        </div>
-        <div class="section-cta" style="justify-content:flex-start;margin-top:24px;"><a href="#formules">Voir les formules →</a></div>
-      </div>
-      <div style="display:flex;align-items:center;width:100%;"><div class="inline-slideshow" id="coord-slideshow">
-          <img class="inline-slide active" src="sunset-corail-08.jpg" alt="Mise en place de la table">
-          <img class="inline-slide" src="sunset-corail-09.jpg" alt="Installation de la nappe">
-          <img class="inline-slide" src="sunset-corail-10.jpg" alt="Tissu fuchsia">
-          <img class="inline-slide" src="sunset-corail-11.jpg" alt="Portrait à travers les fleurs">
-          <img class="inline-slide" src="sunset-corail-12.jpg" alt="Détail vase et serviette">
-          <img class="inline-slide" src="sunset-corail-cover.jpg" alt="Table Sunset Corail">
-        </div></div>
-    </div>
-  </div>
-</section>
+    </article>
 
-<!-- ═══ FORMULES — sélecteur 3 colonnes ═══ -->
-<section class="formules" id="formules">
-  <div class="si">
-    <div class="eye eye-light">Formules</div>
-    <h2 class="st light">Composez votre mariage<br><em>à votre mesure.</em></h2>
-    <div class="divider"></div>
-    <p class="sub light">Cliquez sur une, deux ou trois colonnes. Les tarifs s'affichent en temps réel.</p>
-    <div class="presta-selector">
-      <div class="presta-cols">
-        <!-- DÉCORATION -->
-        <div class="presta-col" id="col-deco" onclick="toggleCol('deco')">
-          <div class="presta-col-header">
-            <div class="presta-check">✓</div>
-            <div class="presta-col-icon">🎨</div>
-            <div class="presta-col-title">Décoration</div>
-            <div class="presta-col-tagline">Sur mesure · Visualisation 3D</div>
-          </div>
-          <div class="presta-col-body">
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Essentielle</span><span class="presta-tier-price">à partir de 100€ / table</span></div><div class="presta-tier-desc">Par table : 1 vase, 4 supports à bougies, 1 numéro de table — visualisation 3D incluse après signature.</div><div class="presta-tier-badge">📦 Mise à disposition · Option d'achat sur devis</div></div>
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Complète</span><span class="presta-tier-price">à partir de 300€ / table</span></div><div class="presta-tier-desc">Par table : 1 vase, 4 supports à bougies, 6 ronds de serviettes, 1 numéro de table, 1 panière à pain + accessoires au choix — visualisation 3D incluse après signature.</div><div class="presta-tier-badge">📦 Mise à disposition · Option d'achat sur devis</div></div>
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Sur mesure</span><span class="presta-tier-price">dès 1 300€</span></div><div class="presta-tier-desc">Décoration complète, installation sur site.</div><div class="presta-tier-badge">📦 Mise à disposition · Option d'achat sur devis</div></div>
-            <div class="presta-level-select" onclick="event.stopPropagation()">
-              <div class="presta-level-label">Choisir un niveau</div>
-              <div class="presta-level-opts">
-                <label class="presta-level-opt" onclick="selectLevel('deco','Essentielle',100,this)"><input type="radio" name="level-deco" value="100"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Essentielle</div><div class="presta-level-opt-price">à partir de 100€ / table</div></div></label>
-                <label class="presta-level-opt" onclick="selectLevel('deco','Complète',300,this)"><input type="radio" name="level-deco" value="300"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Complète</div><div class="presta-level-opt-price">à partir de 300€ / table</div></div></label>
-                <label class="presta-level-opt" onclick="selectLevel('deco','Sur mesure',1300,this)"><input type="radio" name="level-deco" value="1300"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Sur mesure</div><div class="presta-level-opt-price">dès 1 300€</div></div></label>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- CÉRÉMONIE -->
-        <div class="presta-col" id="col-ceremonie" onclick="toggleCol('ceremonie')">
-          <div class="presta-col-header">
-            <div class="presta-check">✓</div>
-            <div class="presta-col-icon">🎙</div>
-            <div class="presta-col-title">Cérémonie laïque</div>
-            <div class="presta-col-tagline">Officiant · Éloquence · Émotion</div>
-          </div>
-          <div class="presta-col-body">
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Voix de cérémonie</span><span class="presta-tier-price">390€</span></div><div class="presta-tier-desc">Lecture des vœux et textes — une voix maîtrisée.</div></div>
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Essentielle</span><span class="presta-tier-price">590€</span></div><div class="presta-tier-desc">Cérémonie complète — rédaction, répétition, animation.</div></div>
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Avec accessoires</span><span class="presta-tier-price">690€</span></div><div class="presta-tier-desc">+ accessoires 3D et livret personnalisé.</div></div>
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Signature cérémonie</span><span class="presta-tier-price">dès 990€</span></div><div class="presta-tier-desc">+ décoration de cérémonie et coordination.</div></div>
-            <div class="presta-level-select" onclick="event.stopPropagation()">
-              <div class="presta-level-label">Choisir un niveau</div>
-              <div class="presta-level-opts">
-                <label class="presta-level-opt" onclick="selectLevel('ceremonie','Voix de cérémonie',390,this)"><input type="radio" name="level-ceremonie" value="390"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Voix de cérémonie</div><div class="presta-level-opt-price">390€</div></div></label>
-                <label class="presta-level-opt" onclick="selectLevel('ceremonie','Essentielle',590,this)"><input type="radio" name="level-ceremonie" value="590"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Essentielle</div><div class="presta-level-opt-price">590€</div></div></label>
-                <label class="presta-level-opt" onclick="selectLevel('ceremonie','Avec accessoires',690,this)"><input type="radio" name="level-ceremonie" value="690"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Avec accessoires</div><div class="presta-level-opt-price">690€</div></div></label>
-                <label class="presta-level-opt" onclick="selectLevel('ceremonie','Signature cérémonie',990,this)"><input type="radio" name="level-ceremonie" value="990"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Signature cérémonie</div><div class="presta-level-opt-price">dès 990€</div></div></label>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- COORDINATION -->
-        <div class="presta-col" id="col-coordination" onclick="toggleCol('coordination')">
-          <div class="presta-col-header">
-            <div class="presta-check">✓</div>
-            <div class="presta-col-icon">🗂</div>
-            <div class="presta-col-title">Coordination</div>
-            <div class="presta-col-tagline">Jour J · Sérénité</div>
-          </div>
-          <div class="presta-col-body">
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Coordination Jour J</span><span class="presta-tier-price">1 200€</span></div><div class="presta-tier-desc">Rétroplanning, prestataires, présence le Jour J.</div></div>
-            <div class="presta-tier"><div class="presta-tier-row"><span class="presta-tier-name">Sur mesure</span><span class="presta-tier-price">Sur devis</span></div><div class="presta-tier-desc">Coordination étendue et suivi personnalisé.</div></div>
-            <div class="presta-level-select" onclick="event.stopPropagation()">
-              <div class="presta-level-label">Choisir un niveau</div>
-              <div class="presta-level-opts">
-                <label class="presta-level-opt" onclick="selectLevel('coordination','Coordination Jour J',1200,this)"><input type="radio" name="level-coordination" value="1200"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Coordination Jour J</div><div class="presta-level-opt-price">1 200€</div></div></label>
-                <label class="presta-level-opt" onclick="selectLevel('coordination','Sur mesure',0,this)"><input type="radio" name="level-coordination" value="0"><div class="presta-level-opt-info"><div class="presta-level-opt-name">Sur mesure</div><div class="presta-level-opt-price">Sur devis</div></div></label>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- RÉCAP -->
-      <div class="presta-recap" id="presta-recap">
-        <div class="presta-recap-title">Votre sélection</div>
-        <div class="presta-recap-lines" id="recap-lines"></div>
-        <div class="presta-recap-divider"></div>
-        <div class="presta-recap-total"><div class="presta-recap-total-label">Estimation totale</div><div class="presta-recap-total-price" id="recap-total">—</div></div>
-        <div id="recap-bundle" style="display:none;"><div class="presta-bundle-badge">✦ Bundle 3 prestations — tarif préférentiel au devis</div></div>
-        <div class="presta-recap-note">Tarifs indicatifs · Devis définitif après notre échange. · Toutes les créations sont proposées en mise à disposition — option d'achat disponible sur devis.</div>
-        <div class="presta-cta-row"><button class="presta-cta-main" onclick="sendToForm()">Demander mon devis →</button></div>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<!-- ═══ PROCESSUS — condensé ═══ -->
-<section class="processus" id="processus">
-  <div class="si">
-    <div class="eye eye-light">Comment ça se passe</div>
-    <h2 class="st light">De votre message<br><em>au Jour J.</em></h2>
-    <div class="divider"></div>
-    <div class="proc-steps">
-      <div class="proc-step"><div class="proc-num">1<span class="proc-icon">✉</span></div><div class="proc-delay">J+0</div><div class="proc-title">Contact</div><div class="proc-text">Formulaire ou Instagram. Réponse sous 72h.</div></div>
-      <div class="proc-step"><div class="proc-num">2<span class="proc-icon">📞</span></div><div class="proc-delay">Semaine 1</div><div class="proc-title">Appel découverte</div><div class="proc-text">30 min. Gratuit. Sans engagement.</div></div>
-      <div class="proc-step"><div class="proc-num">3<span class="proc-icon">📋</span></div><div class="proc-delay">Semaine 1-2</div><div class="proc-title">Devis personnalisé</div><div class="proc-text">Adapté à votre projet. Aucune pression.</div></div>
-      <div class="proc-step"><div class="proc-num">4<span class="proc-icon">🖼</span></div><div class="proc-delay">Après signature</div><div class="proc-title">Visualisation 3D</div><div class="proc-text">Vous validez chaque détail avant fabrication.</div></div>
-      <div class="proc-step"><div class="proc-num">5<span class="proc-icon">🛠</span></div><div class="proc-delay">J-X</div><div class="proc-title">Fabrication</div><div class="proc-text">Artisanale, soigneuse, suivie.</div></div>
-      <div class="proc-step"><div class="proc-num">6<span class="proc-icon">✨</span></div><div class="proc-delay">Jour J</div><div class="proc-title">Livraison &amp; présence</div><div class="proc-text">Installation, cérémonie, coordination — je suis là.</div></div>
-    </div>
-    <div class="section-cta"><a href="#rdv">Démarrer →</a></div>
-  </div>
-</section>
-
-<!-- ═══ PREUVE ═══ -->
-<section class="pourquoi" id="preuve" style="background:var(--parch);">
-  <div class="si">
-    <div class="eye">Garanties</div>
-    <h2 class="st">Ce que vous pouvez<br><em>attendre de moi.</em></h2>
-    <div class="divider"></div>
-    <div class="pq-grid">
-      <div class="pq-item"><div class="pq-check">✓</div><div class="pq-label"><strong>Professionnel français</strong><span>Basé à Naves, Corrèze. Créations 100% faites main.</span></div></div>
-      <div class="pq-item"><div class="pq-check">✓</div><div class="pq-label"><strong>Visualisation 3D incluse</strong><span>Vous validez avant fabrication. Toujours.</span></div></div>
-      
-      <div class="pq-item"><div class="pq-check">✓</div><div class="pq-label"><strong>Réponse sous 72h</strong><span>Je vous réponds personnellement, toujours.</span></div></div>
-      <div class="pq-item"><div class="pq-check">✓</div><div class="pq-label"><strong>Accompagnement complet</strong><span>Du premier échange à l'installation le Jour J.</span></div></div>
-      <div class="pq-item"><div class="pq-check">✓</div><div class="pq-label"><strong>Devis gratuit</strong><span>Sans engagement. Sans pression.</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ À PROPOS ═══ -->
-<section class="apropos" id="apropos">
-  <div class="si">
-    <div class="apropos-split">
-      <div class="apropos-img">
-        <img src="justin.jpg" alt="Justin — Dis-moi Oui by Holrï" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;">
-      </div>
-      <div class="apropos-content">
-        <div class="eye eye-light">Le créateur</div>
-        <h2 class="st">L'humain<br><em>avant tout.</em></h2>
-        <div class="divider"></div>
-
-        <div class="apropos-block">
-          <p class="sub">Derrière chaque création, chaque cérémonie, chaque détail, il y a moi : <strong style="color:var(--ink);">Justin.</strong></p>
-          <p class="sub" style="margin-top:10px;">Un grand gaillard toujours le sourire aux lèvres, l'esprit en ébullition, les baskets prêtes à partir à l'aventure. Je suis de ceux qui pensent que la vie mérite d'être vécue pleinement — en osant suivre les idées les plus folles.</p>
-        </div>
-
-        <div class="apropos-block" style="margin-top:24px;">
-          <div class="apropos-block-title">Pourquoi je fais ça</div>
-          <div class="apropos-quote">Créer, c'est raconter une histoire.<br>La vôtre.</div>
-          <p class="sub">Mon objectif reste toujours le même : transformer vos idées, vos souvenirs et votre personnalité en une expérience qui vous ressemble. Vous seuls, au centre de tout.</p>
-        </div>
-
-        <div class="apropos-highlight">
-          L'impossible n'est jamais une réponse. C'est une invitation à créer autrement.<br><br>
-          Vous avez une idée folle ? Une envie qu'on vous a dite irréalisable ?<br>
-          <strong style="color:var(--gold);">Alors nous partons déjà sur de bonnes bases.</strong>
-        </div>
-
-        <div class="apropos-cta-block">
-          <div class="apropos-cta-title">On écrit la suite ensemble ?</div>
-          <div class="apropos-cta-text">Si vous cherchez quelqu'un capable de vous écouter, de comprendre votre histoire et de donner vie à vos idées — j'ai hâte de faire votre rencontre.</div>
-          <button class="apropos-btn" onclick="document.getElementById('rdv').scrollIntoView({behavior:'smooth'})">Commençons cette aventure →</button>
-        </div>
-        <div class="apropos-sign">Justin — Holrï</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ GALERIE PAR THÈMES ═══ -->
-<section class="galerie" id="galerie">
-  <div class="si">
-    <div class="eye">Collections</div>
-    <h2 class="st">Nos thèmes de décoration</h2>
-    <div class="divider"></div>
-    <p class="sub">Chaque collection est conçue et fabriquée à la main, avec une visualisation 3D avant fabrication. Cliquez sur une photo pour l'agrandir.</p>
-
-    <div class="themes-grid">
-
-      <!-- ── TERRACOTTA & VERT SAUGE ── -->
-      <div class="theme-card" onclick="openTheme('terracotta')">
-        <div class="theme-cover">
-          <img src="1785151648632.png" alt="Terracotta & Vert Sauge">
-          <div class="theme-cover-label">Terracotta &amp; Vert Sauge</div>
-        </div>
-        <div class="theme-body">
-          <div class="theme-desc">Tons chauds terracotta et vert sauge, herbes de pampa, marguerites et bougies — une décoration champêtre et lumineuse inspirée de la nature.</div>
-          <div class="theme-mini-grid" id="mini-terracotta">
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('terracotta',1)"><img src="1000048812.png" alt="Détail table"></div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('terracotta',2)"><img src="1000051366.png" alt="Centres de table"></div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('terracotta',3)"><img src="terracotta-vert-sauge-04.jpg" alt="Arche cérémonie"></div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('terracotta',4)"><img src="terracotta-vert-sauge-05.jpg" alt="Vases champêtres"></div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('terracotta',5)"><img src="terracotta-vert-sauge-06.jpg" alt="Composition florale"></div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('terracotta',6)"><img src="terracotta-vert-sauge-07.jpg" alt="Vases terracotta"></div>
-          </div>
-        </div>
-        <div class="theme-footer">
-          <span class="theme-count">14 photos</span>
-          <button class="theme-cta">Voir la collection →</button>
-        </div>
-      </div>
-
-      <!-- ── BOHÈME CHAMPÊTRE ── -->
-      <div class="theme-card" onclick="openTheme('boheme')">
-        <div class="theme-cover">
-          <img src="boheme-champetre-01.jpg" alt="Bohème Champêtre">
-          <div class="theme-cover-label">Bohème Champêtre</div>
-        </div>
-        <div class="theme-body">
-          <div class="theme-desc">Vases blancs striés, fleurs séchées colorées, eucalyptus et lumières dorées — une ambiance bohème naturelle et élégante, entre poésie et raffinement.</div>
-          <div class="theme-mini-grid" id="mini-boheme">
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('boheme',0)"><img src="boheme-champetre-01.jpg" alt="Bohème Champêtre"></div>
-            <div class="theme-mini-ph">📸</div>
-            <div class="theme-mini-ph">📸</div>
-          </div>
-        </div>
-        <div class="theme-footer">
-          <span class="theme-count">Photos à venir</span>
-          <button class="theme-cta">Voir la collection →</button>
-        </div>
-      </div>
-
-      <!-- ── VIEUX ROSE BOHÈME ── -->
-      <div class="theme-card" onclick="openTheme('vieuxrose')">
-        <div class="theme-cover">
-          <img src="vieux-rose-boheme-01.jpg" alt="Vieux Rose Bohème">
-          <div class="theme-cover-label">Vieux Rose Bohème</div>
-        </div>
-        <div class="theme-body">
-          <div class="theme-desc">Vases rose poudré et nude, herbes de pampa, fleurs roses délicates — une ambiance romantique et douce, entre féminité et bohème raffiné.</div>
-          <div class="theme-mini-grid" id="mini-vieuxrose">
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('vieuxrose',0)"><img src="vieux-rose-boheme-01.jpg" alt="Vieux Rose Bohème"></div>
-            <div class="theme-mini-ph">📸</div>
-            <div class="theme-mini-ph">📸</div>
-          </div>
-        </div>
-        <div class="theme-footer">
-          <span class="theme-count">Photos à venir</span>
-          <button class="theme-cta">Voir la collection →</button>
-        </div>
-      </div>
-
-      <!-- ── SUNSET CORAIL ── -->
-      <div class="theme-card" onclick="openTheme('sunset')">
-        <div class="theme-cover">
-          <img src="sunset-corail-cover.jpg" alt="Sunset Corail" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-          <div class="theme-cover-placeholder" style="display:none;">
-            <span style="font-size:36px;opacity:.4;">🌅</span>
-            <span>Photos à venir</span>
-          </div>
-          <div class="theme-cover-label">Sunset Corail</div>
-        </div>
-        <div class="theme-body">
-          <div class="theme-desc">Tons corail, ambre et or, fleurs chaudes et lumières de coucher de soleil — une décoration lumineuse et romantique pour un mariage mémorable.</div>
-          <div class="theme-mini-grid" id="mini-sunset">
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('sunset',0)">
-              <img src="sunset-corail-cover.jpg" alt="Sunset Corail" onerror="this.parentElement.innerHTML='<div class=theme-mini-ph>🌅</div>'">
-            </div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('sunset',1)">
-              <img src="sunset-corail-08.jpg" alt="Sunset Corail" onerror="this.parentElement.innerHTML='<div class=theme-mini-ph>🌅</div>'">
-            </div>
-            <div class="theme-mini-img" onclick="event.stopPropagation();openLightbox('sunset',2)">
-              <img src="sunset-corail-09.jpg" alt="Sunset Corail" onerror="this.parentElement.innerHTML='<div class=theme-mini-ph>🌅</div>'">
-            </div>
-          </div>
-        </div>
-        <div class="theme-footer">
-          <span class="theme-count" id="count-sunset">6 photos</span>
-          <button class="theme-cta">Voir la collection →</button>
-        </div>
-      </div>
-
-    </div><!-- /themes-grid -->
-  </div>
-</section>
-
-<!-- ── LIGHTBOX ── -->
-<div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
-  <button class="lightbox-nav lightbox-prev" onclick="event.stopPropagation();navLightbox(-1)">‹</button>
-  <img id="lightbox-img" src="" alt="">
-  <button class="lightbox-nav lightbox-next" onclick="event.stopPropagation();navLightbox(1)">›</button>
-  <div class="lightbox-caption" id="lightbox-caption"></div>
-</div>
-
-<!-- ═══ TÉMOIGNAGES ═══ -->
-<section class="social-proof" id="temoignages">
-  <div class="si">
-    <div class="eye">Ils me font confiance</div>
-    <h2 class="st">Les premières histoires<br><em>s'écrivent en ce moment.</em></h2>
-    <div class="divider"></div>
-    <div style="max-width:640px;margin:0 auto;text-align:center;padding:40px 28px;background:var(--white);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 24px rgba(196,144,58,0.08);">
-      <div style="font-size:32px;margin-bottom:16px;">✦</div>
-      <p style="font-family:'Georgia',serif;font-style:italic;font-size:clamp(16px,2.2vw,20px);color:var(--ink);line-height:1.55;margin-bottom:14px;">"Les premiers mariages de la saison sont en cours.<br>Les témoignages seront publiés ici dès leur retour de voyage de noces."</p>
-      <div style="width:36px;height:1px;background:var(--gold);margin:16px auto;opacity:.6;"></div>
-
-      <!-- Boutons Google Avis -->
-      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
-
-        <!-- Voir les avis -->
-        <a href="https://maps.app.goo.gl/LjxtR3fs8XXdCJpY9" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:10px;padding:12px 20px;background:var(--white);border:1px solid var(--border);border-radius:6px;text-decoration:none;transition:box-shadow .2s,border-color .2s;box-shadow:0 2px 8px rgba(0,0,0,0.06);"
-           onmouseover="this.style.borderColor='#C4903A';this.style.boxShadow='0 4px 16px rgba(196,144,58,0.15)'"
-           onmouseout="this.style.borderColor='var(--border)';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-          </svg>
-          <span style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--ink);font-weight:500;">Voir nos avis</span>
-        </a>
-
-        <!-- Laisser un avis -->
-        <a href="https://maps.app.goo.gl/LjxtR3fs8XXdCJpY9" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:10px;padding:12px 20px;background:var(--gold);border:1px solid var(--gold);border-radius:6px;text-decoration:none;transition:background .2s;box-shadow:0 2px 8px rgba(196,144,58,0.25);"
-           onmouseover="this.style.background='#9A7A52'"
-           onmouseout="this.style.background='var(--gold)'">
-          <span style="font-size:15px;">⭐</span>
-          <span style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#fff;font-weight:600;">Laisser un avis</span>
-        </a>
-
-      </div>
-
-      <p style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--inkL);margin-bottom:14px;">Suivez les coulisses des créations en cours sur Instagram.</p>
-      <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
-        <a class="social-btn" href="INSTAGRAM_URL_ICI" target="_blank" rel="noopener"><span class="social-btn-icon">📷</span>Instagram</a>
-        <a class="social-btn" href="FACEBOOK_URL_ICI" target="_blank" rel="noopener"><span class="social-btn-icon">📘</span>Facebook</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ RDV ═══ -->
-<section class="rdv" id="rdv">
-  <div class="si">
-    <div class="rdv-split">
-      <div>
-        <div class="eye">Rendez-vous découverte</div>
-        <h2 class="st">Un échange gratuit<br><em>pour donner vie à vos idées.</em></h2>
-        <div class="divider"></div>
-        <p class="sub">Vous avez une vision — même floue. 30 minutes suffisent. Sans engagement. Sans pression.</p>
-        <div class="rdv-values">
-          <div class="rdv-val"><div class="rdv-dot"></div>Appel gratuit &amp; sans engagement</div>
-          <div class="rdv-val"><div class="rdv-dot"></div>Réponse sous 72 heures</div>
-          <div class="rdv-val"><div class="rdv-dot"></div>Visualisation 3D incluse après signature du devis</div>
-          <div class="rdv-val"><div class="rdv-dot"></div>Devis personnalisé après échange</div>
-        </div>
-      </div>
-      <div>
-        <div class="form-card">
-          <!-- CALENDLY -->
-          <div class="calendly-block">
-            <div class="calendly-block-title">📅 Choisissez votre créneau</div>
-            <div class="calendly-block-sub">Sélectionnez directement un horaire — l'appel dure 30 minutes.</div>
-            <button class="calendly-btn" onclick="openCalendly()"><span class="calendly-btn-icon">🗓</span>Réserver mon créneau</button>
-          </div>
-          <div class="rdv-or">ou remplissez le formulaire</div>
-          <div class="fc-title">Votre projet en quelques mots</div>
-          <div class="fc-sub">Je vous réponds personnellement sous 72h.</div>
-          <div id="rdvForm">
-            <div class="f2">
-              <div class="fg"><label class="fl" for="r-prenom">Prénom <span class="req">*</span></label><input type="text" class="fi" id="r-prenom" placeholder="Sophie" autocomplete="given-name"><div class="ferr" id="r-prenomE">Requis.</div></div>
-              <div class="fg"><label class="fl" for="r-nom">Nom <span class="req">*</span></label><input type="text" class="fi" id="r-nom" placeholder="Martin" autocomplete="family-name"><div class="ferr" id="r-nomE">Requis.</div></div>
-            </div>
-            <div class="fg"><label class="fl" for="r-tel">Téléphone <span class="req">*</span></label><input type="tel" class="fi" id="r-tel" placeholder="06 12 34 56 78" autocomplete="tel"><div class="ferr" id="r-telE">Numéro requis.</div></div>
-            <div class="fg"><label class="fl" for="r-email">Email <span class="req">*</span></label><input type="email" class="fi" id="r-email" placeholder="sophie@exemple.fr" autocomplete="email"><div class="ferr" id="r-emailE">Email invalide.</div></div>
-            <div class="fg"><label class="fl" for="r-date">Date du mariage</label><input type="date" class="fi" id="r-date"></div>
-            <div class="fg">
-              <label class="fl">Ce qui vous intéresse</label>
-              <div class="fchips" id="r-formule">
-                <div class="fchip" data-v="Décoration" onclick="fchip(this,'r-formule')">Décoration</div>
-                <div class="fchip" data-v="Officiant" onclick="fchip(this,'r-formule')">Officiant</div>
-                <div class="fchip" data-v="Coordination" onclick="fchip(this,'r-formule')">Coordination</div>
-                <div class="fchip" data-v="Jour J Intégral" onclick="fchip(this,'r-formule')">Jour J Intégral</div>
-                <div class="fchip" data-v="Je ne sais pas encore" onclick="fchip(this,'r-formule')">Je ne sais pas encore</div>
-              </div>
-            </div>
-            <div class="fg">
-              <label class="fl">Budget envisagé</label>
-              <div class="fchips" id="r-budget">
-                <div class="fchip" data-v="Moins de 1 500€" onclick="fchip(this,'r-budget')">— de 1 500€</div>
-                <div class="fchip" data-v="1 500 – 3 000€" onclick="fchip(this,'r-budget')">1 500 – 3 000€</div>
-                <div class="fchip" data-v="3 000 – 6 000€" onclick="fchip(this,'r-budget')">3 000 – 6 000€</div>
-                <div class="fchip" data-v="+ de 6 000€" onclick="fchip(this,'r-budget')">+ de 6 000€</div>
-              </div>
-            </div>
-            <div class="fg"><label class="fl" for="r-msg">Votre projet</label><textarea class="fta" id="r-msg" placeholder="Style, couleurs, nombre d'invités, lieu..."></textarea></div>
-            <div class="frgpd">Vos données sont utilisées uniquement pour préparer notre échange.</div>
-            <div class="fload" id="r-load"><div class="spinner"></div> Envoi en cours…</div>
-            <button class="fsub" id="r-btn" onclick="submitRdv()">Échangeons sur votre projet →</button>
-          </div>
-          <div class="fok" id="r-ok">
-            <div class="fok-icon">✦</div>
-            <div class="fok-title">Merci pour votre confiance.</div>
-            <div class="fok-text">Je vous contacterai personnellement sous 72 heures.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ FAQ — condensée ═══ -->
-<section class="faq" id="faq">
-  <div class="si">
-    <div class="eye">Questions fréquentes</div>
-    <h2 class="st">Tout ce que vous<br><em>souhaitez savoir.</em></h2>
-    <div class="divider"></div>
-    <div class="faq-list">
-      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">En quoi consiste la visualisation 3D ?<div class="faq-icon">+</div></div><div class="faq-a">Avant toute fabrication, vous recevez une modélisation réaliste de votre décoration. Vous validez chaque détail — couleurs, formes, proportions. Je ne fabrique qu'après votre accord total.</div></div>
-      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Peut-on choisir une seule prestation ?<div class="faq-icon">+</div></div><div class="faq-a">Oui. Décoration, officiant et coordination sont disponibles séparément ou en bundle. Vous composez votre formule librement.</div></div>
-      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Où intervenez-vous ?<div class="faq-icon">+</div></div><div class="faq-a">Je suis basé à Naves (Corrèze, 19). J'interviens en priorité en Corrèze et Nouvelle-Aquitaine, et sur toute la France pour les projets complets. Les déplacements au-delà de 80 km sont facturés selon frais réels, précisés dans le devis.</div></div>
-      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Combien de temps à l'avance réserver ?<div class="faq-icon">+</div></div><div class="faq-a">3 à 4 mois minimum. Pour un Jour J Intégral, 6 mois est idéal pour concevoir, visualiser, ajuster et fabriquer sereinement.</div></div>
-      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Intervenez-vous sur d'autres événements ?<div class="faq-icon">+</div></div><div class="faq-a">Le mariage est ma spécialité principale. J'interviens aussi pour des baptêmes, anniversaires et événements d'entreprise. Contactez-moi pour en discuter.</div></div>
-    </div>
-    <div class="section-cta"><a href="#rdv">D'autres questions ? Parlons-en →</a></div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="ft-logo">Dis-moi Oui <em>by Holrï</em></div>
-  <div class="ft-tag">Naves · Corrèze · Nouvelle-Aquitaine · France</div>
-  <div style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;color:rgba(255,255,255,0.22);letter-spacing:0.08em;margin-bottom:20px;">Décoration sur mesure · Officiant de cérémonie laïque · Coordination Jour J</div>
-  <div class="ft-social">
-    <a href="INSTAGRAM_URL_ICI" target="_blank" rel="noopener" id="ft-instagram" style="border:1px dashed rgba(168,132,74,0.4);padding:4px 10px;border-radius:3px;">📷 Instagram — À compléter</a>
-    <a href="FACEBOOK_URL_ICI" target="_blank" rel="noopener" id="ft-facebook" style="border:1px dashed rgba(168,132,74,0.4);padding:4px 10px;border-radius:3px;">📘 Facebook — À compléter</a>
-    <a href="#rdv">✉ Me contacter</a>
-  </div>
-  <div class="ft-div"></div>
-  <div class="ft-legal">© <span id="ft-year"></span> Dis-moi Oui by Holrï · Tous droits réservés · Créations sur mesure</div>
+<footer>
+  © <span id="year">2026</span> Justin Pichard · Naves, Corrèze
 </footer>
 
-<script>
-const SHEET_URL = "https://script.google.com/macros/s/AKfycbxR2W6hcNx2v_Y_0NP7cWH62MYBXVkkZNm6-F_xPXGXWu_sIdv0dljzmn8BYpzIejcn/exec";
-document.getElementById('ft-year').textContent = new Date().getFullYear();
-(function(){ const d=document.getElementById('r-date'); if(d) d.min=new Date().toISOString().split('T')[0]; })();
-
-function toggleNav() {
-  const nl = document.querySelector('.nav-links');
-  if (!nl) return;
-  nl.style.cssText = nl.style.display === 'flex' ? '' : 'display:flex;flex-direction:column;position:fixed;top:64px;left:0;right:0;background:rgba(23,18,13,0.98);padding:20px 24px;gap:16px;z-index:199;';
-}
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const t = document.querySelector(a.getAttribute('href'));
-    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
-  });
-});
-function fchip(chip, gid) {
-  document.querySelectorAll(`#${gid} .fchip`).forEach(c => c.classList.remove('on'));
-  chip.classList.add('on');
-}
-function getChip(gid) {
-  const s = document.querySelector(`#${gid} .fchip.on`);
-  return s ? s.dataset.v : '';
-}
-function scrollRdv(formule) {
-  document.getElementById('rdv').scrollIntoView({behavior:'smooth'});
-  if (formule) setTimeout(() => {
-    document.querySelectorAll('#r-formule .fchip').forEach(c => c.classList.toggle('on', c.dataset.v === formule));
-  }, 600);
-}
-function vfield(id, eid, test, msg) {
-  const v = document.getElementById(id).value.trim();
-  const ok = test(v);
-  document.getElementById(id).classList.toggle('err', !ok);
-  const e = document.getElementById(eid);
-  if (!ok) { e.textContent = msg; e.classList.add('on'); } else e.classList.remove('on');
-  return ok;
-}
-async function submitRdv() {
-  const ok1 = vfield('r-prenom','r-prenomE', v=>v.length>1, 'Requis.');
-  const ok2 = vfield('r-nom','r-nomE', v=>v.length>1, 'Requis.');
-  const ok3 = vfield('r-tel','r-telE', v=>v.replace(/\s/g,'').length>=9, 'Numéro requis.');
-  const ok4 = vfield('r-email','r-emailE', v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), 'Email invalide.');
-  if (!ok1||!ok2||!ok3||!ok4) return;
-  document.getElementById('r-load').classList.add('on');
-  document.getElementById('r-btn').style.display = 'none';
-  const data = {
-    type:'rdv_site', source:'site_mariage',
-    ref:'RDV-'+Date.now().toString(36).toUpperCase().slice(-6),
-    date: new Date().toLocaleDateString('fr-FR'),
-    prenom: document.getElementById('r-prenom').value.trim(),
-    nom: document.getElementById('r-nom').value.trim(),
-    tel: document.getElementById('r-tel').value.trim(),
-    email: document.getElementById('r-email').value.trim(),
-    dateMariage: document.getElementById('r-date').value || '',
-    formule: getChip('r-formule'),
-    budget: getChip('r-budget'),
-    message: document.getElementById('r-msg').value.trim(),
-  };
-  try { const l=JSON.parse(localStorage.getItem('rdv_site')||'[]');l.unshift(data);localStorage.setItem('rdv_site',JSON.stringify(l)); } catch(e){}
-  if (SHEET_URL && SHEET_URL !== "COLLE_ICI_TON_URL_APPS_SCRIPT") {
-    try { await fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}); } catch(e){}
-  }
-  document.getElementById('r-load').classList.remove('on');
-  document.getElementById('rdvForm').style.display = 'none';
-  document.getElementById('r-ok').classList.add('on');
-}
-function toggleFaq(btn) {
-  const item = btn.parentElement;
-  const wasOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-  if (!wasOpen) item.classList.add('open');
-}
-
-// ── CALENDLY ──────────────────────────────────
-// Remplace TON_LIEN_CALENDLY par ton URL Calendly
-// ex: https://calendly.com/latelierdholri/appel-decouverte
-const CALENDLY_URL = "https://calendly.com/justin-pichard87/new-meeting";
-
-function openCalendly() {
-  if (typeof Calendly !== 'undefined') {
-    Calendly.initPopupWidget({ url: CALENDLY_URL });
-  } else {
-    // Fallback si Calendly pas encore chargé
-    window.open(CALENDLY_URL, '_blank');
-  }
-}
-
-
-const selection = { deco: null, ceremonie: null, coordination: null };
-const labels = { deco: 'Décoration', ceremonie: 'Cérémonie laïque', coordination: 'Coordination' };
-
-function toggleCol(cat) {
-  const col = document.getElementById('col-' + cat);
-  const isSelected = col.classList.contains('selected');
-  if (isSelected) {
-    col.classList.remove('selected');
-    selection[cat] = null;
-  } else {
-    col.classList.add('selected');
-    if (!selection[cat]) selection[cat] = { name: null, price: 0 };
-  }
-  updateRecap();
-}
-
-function selectLevel(cat, name, price, el) {
-  selection[cat] = { name, price };
-  document.querySelectorAll('#col-' + cat + ' .presta-level-opt').forEach(o => o.classList.remove('active'));
-  el.classList.add('active');
-  updateRecap();
-}
-
-function updateRecap() {
-  const recap = document.getElementById('presta-recap');
-  const lines = document.getElementById('recap-lines');
-  const totalEl = document.getElementById('recap-total');
-  const bundleEl = document.getElementById('recap-bundle');
-  const active = Object.entries(selection).filter(([,v]) => v !== null);
-  if (active.length === 0) { recap.classList.remove('visible'); return; }
-  recap.classList.add('visible');
-  let html = '', total = 0, hasDevis = false, count = 0;
-  active.forEach(([cat, v]) => {
-    const lbl = labels[cat];
-    const lvl = v && v.name ? v.name : '<em style="opacity:.5">— niveau à choisir</em>';
-    const priceStr = v && v.price > 0 ? v.price.toLocaleString('fr-FR') + '\u20ac' : v ? 'Sur devis' : '\u2014';
-    if (v && v.price > 0) total += v.price; else if (v) hasDevis = true;
-    count++;
-    html += '<div class="presta-recap-line"><span>' + lbl + ' \u00b7 ' + lvl + '</span><span>' + priceStr + '</span></div>';
-  });
-  lines.innerHTML = html;
-  totalEl.textContent = total > 0 ? '\u00c0 partir de ' + total.toLocaleString('fr-FR') + '\u20ac' + (hasDevis ? ' + sur devis' : '') : 'Sur devis';
-  bundleEl.style.display = count === 3 ? 'block' : 'none';
-}
-
-function sendToForm() {
-  const active = Object.entries(selection).filter(([,v]) => v !== null);
-  const summary = active.map(([cat, v]) => labels[cat] + (v && v.name ? ' \u00b7 ' + v.name : '')).join(' + ');
-  document.getElementById('rdv').scrollIntoView({ behavior: 'smooth' });
-  setTimeout(() => { const m = document.getElementById('r-msg'); if (m && summary) m.value = summary; }, 700);
-}
-</script>
+<!-- ═══ Fenêtre proposée automatiquement à la première visite ═══ -->
+<div class="modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title" aria-hidden="true">
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="Fermer" data-dismiss>×</button>
+    <div class="monogram" aria-hidden="true">JP</div>
+    <h2 id="contact-title">Enregistrer mon contact</h2>
+    <p class="sub">Ajoutez-moi à votre répertoire pour me retrouver facilement.</p>
+    <div class="card-info">
+      <strong>Justin Pichard</strong>
+      <span>Dis-moi Oui by Holrï</span>
+      <span>06 26 77 93 68</span>
+      <span>Justin.pichard@hotmail.fr</span>
+    </div>
+    <a class="btn-primary" id="modal-save" href="justin-pichard.vcf" type="text/vcard" data-save-contact>Enregistrer mon contact</a>
+    <button class="btn-text" type="button" data-dismiss>Continuer vers le site</button>
+    <p class="modal-note">Votre téléphone vous demandera de confirmer l'ajout.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
+(function () {
+  'use strict';
+  var KEY = 'hrl_contact_choice';       // 'saved' = a cliqué sur « Enregistrer » · 'dismissed' = a fermé ou refusé
+  var memory = null;                    // secours si le navigateur interdit le stockage (navigation privée)
 
-// ── Diaporamas inline sections ────────────────────────────────
-(function() {
-  function startSlideshow(id) {
-    var container = document.getElementById(id);
-    if (!container) return;
-    var slides = container.querySelectorAll('.inline-slide');
-    if (slides.length < 2) return;
-    var idx = 0;
-    setInterval(function() {
-      slides[idx].classList.remove('active');
-      idx = (idx + 1) % slides.length;
-      slides[idx].classList.add('active');
-    }, 4000);
+  function read() {
+    try { return window.localStorage.getItem(KEY); } catch (e) {}
+    try { return window.sessionStorage.getItem(KEY); } catch (e) {}
+    return memory;
   }
-  startSlideshow('deco-slideshow');
-  startSlideshow('coord-slideshow');
-})();
-
-// ── DONNÉES DES THÈMES ──────────────────────────────────────────
-const THEMES = {
-  terracotta: {
-    name: 'Terracotta & Vert Sauge',
-    cover: '1785151648632.png',
-    photos: [
-      { src: '1785151648632.png', label: "Vue d'ensemble" },
-      { src: '1000048812.png', label: 'Détail centre de table' },
-      { src: '1000051366.png', label: 'Table de réception' },
-      { src: 'terracotta-vert-sauge-04.jpg', label: 'Arche de cérémonie' },
-      { src: 'terracotta-vert-sauge-05.jpg', label: 'Vases champêtres' },
-      { src: 'terracotta-vert-sauge-06.jpg', label: 'Composition florale' },
-      { src: 'terracotta-vert-sauge-07.jpg', label: 'Vases terracotta & sauge' },
-      { src: 'terracotta-vert-sauge-08.jpg', label: 'Shooting — Table principale' },
-      { src: 'terracotta-vert-sauge-09.jpg', label: 'Lanternes diverses' },
-      { src: 'terracotta-vert-sauge-10.jpg', label: 'Shooting — Bougeoirs & accessoires' },
-      { src: 'terracotta-vert-sauge-11.jpg', label: 'Assiette & rond de serviette' },
-      { src: 'terracotta-vert-sauge-12.jpg', label: 'Rond de serviette' },
-      { src: 'terracotta-vert-sauge-13.jpg', label: 'Rond de serviette oiseau' },
-      { src: 'terracotta-vert-sauge-14.jpg', label: 'Détail oiseau' },
-    ]
-  },
-  boheme: {
-    name: 'Bohème Champêtre',
-    cover: 'boheme-champetre-01.jpg',
-    photos: [
-      { src: 'boheme-champetre-01.jpg', label: 'Bohème Champêtre' },
-    ]
-  },
-  vieuxrose: {
-    name: 'Vieux Rose Bohème',
-    cover: 'vieux-rose-boheme-01.jpg',
-    photos: [
-      { src: 'vieux-rose-boheme-01.jpg', label: 'Vieux Rose Bohème' },
-    ]
-  },
-  sunset: {
-    name: 'Sunset Corail',
-    cover: 'sunset-corail-cover.jpg',
-    photos: [
-      { src: 'sunset-corail-cover.jpg', label: 'Sunset Corail — Vue d\'ensemble' },
-      { src: 'sunset-corail-08.jpg', label: 'Justin — mise en place' },
-      { src: 'sunset-corail-09.jpg', label: 'Installation nappe' },
-      { src: 'sunset-corail-10.jpg', label: 'Tissu fuchsia' },
-      { src: 'sunset-corail-11.jpg', label: 'Justin — portrait' },
-      { src: 'sunset-corail-12.jpg', label: 'Détail vase corail' },
-    ]
+  function write(value) {
+    memory = value;
+    try { window.localStorage.setItem(KEY, value); return; } catch (e) {}
+    try { window.sessionStorage.setItem(KEY, value); } catch (e) {}
   }
-};
+  function clearChoice() {
+    memory = null;
+    try { window.localStorage.removeItem(KEY); } catch (e) {}
+    try { window.sessionStorage.removeItem(KEY); } catch (e) {}
+  }
 
-// ── Diaporama hero — alimenté par les covers des thèmes ──────────
-document.addEventListener('DOMContentLoaded', function() {
-  var slidesEl = document.querySelector('.hero-slideshow');
-  if (false && slidesEl) {
-    slidesEl.innerHTML = '';
-    var covers = Object.values(THEMES).map(function(t){ return t.cover; }).filter(Boolean);
-    covers.forEach(function(src, i) {
-      var d = document.createElement('div');
-      d.className = 'slide' + (i === 0 ? ' active' : '');
-      d.style.backgroundImage = "url('" + src + "')";
-      slidesEl.appendChild(d);
+  // Pour retester la première visite : ajouter ?reset à l'adresse de la page.
+  if (/[?&]reset(=|&|$)/.test(window.location.search)) { clearChoice(); }
+
+  var modal = document.getElementById('contact-modal');
+  var toast = document.getElementById('toast');
+  var main = document.querySelector('main');
+  var header = document.querySelector('.topbar');
+  var lastFocus = null, toastTimer = null;
+
+  function showToast(text) {
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 7000);
+  }
+
+  function openModal() {
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    main.setAttribute('aria-hidden', 'true');
+    header.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = 'hidden';
+    // Le focus est donné un instant plus tard : tant que la transition d'affichage n'a pas démarré, la fenêtre n'est pas encore focalisable.
+    setTimeout(function () { var first = document.getElementById('modal-save'); if (first && isOpen()) { first.focus(); } }, 60);
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    main.removeAttribute('aria-hidden');
+    header.removeAttribute('aria-hidden');
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+  }
+  function isOpen() { return modal.classList.contains('open'); }
+
+  // Fermer / refuser : on mémorise le choix, sans écraser un « saved » déjà enregistré.
+  function dismiss() {
+    if (!read()) { write('dismissed'); }
+    closeModal();
+  }
+
+  // Tout lien « Enregistrer mon contact » : on mémorise, puis on laisse le téléphone ouvrir la fiche (aucun preventDefault).
+  var saveLinks = document.querySelectorAll('[data-save-contact]');
+  for (var i = 0; i < saveLinks.length; i++) {
+    saveLinks[i].addEventListener('click', function () {
+      write('saved');
+      showToast('La fiche contact s\u2019ouvre : confirmez l\u2019ajout dans votre téléphone.');
+      if (isOpen()) { setTimeout(closeModal, 350); }
     });
-    if (covers.length > 1) {
-      var idx = 0;
-      setInterval(function() {
-        var slides = slidesEl.querySelectorAll('.slide');
-        slides[idx].classList.remove('active');
-        idx = (idx + 1) % slides.length;
-        slides[idx].classList.add('active');
-      }, 5000);
-    }
   }
-});
+  var closers = document.querySelectorAll('[data-dismiss]');
+  for (var j = 0; j < closers.length; j++) { closers[j].addEventListener('click', dismiss); }
+  modal.addEventListener('click', function (e) { if (e.target === modal) { dismiss(); } });
 
-// ── Lightbox ─────────────────────────────────────────────────────
-var lbTheme = null, lbIdx = 0;
+  document.addEventListener('keydown', function (e) {
+    if (!isOpen()) { return; }
+    if (e.key === 'Escape') { dismiss(); return; }
+    if (e.key === 'Tab') {                 // le focus reste dans la fenêtre tant qu'elle est ouverte
+      var f = modal.querySelectorAll('a[href], button');
+      if (!f.length) { return; }
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
 
-function openLightbox(theme, idx) {
-  lbTheme = theme; lbIdx = idx; showLightbox();
-}
-function showLightbox() {
-  var photos = THEMES[lbTheme] ? THEMES[lbTheme].photos : [];
-  if (!photos.length) return;
-  var photo = photos[lbIdx];
-  document.getElementById('lightbox-img').src = photo.src;
-  document.getElementById('lightbox-img').alt = photo.label;
-  document.getElementById('lightbox-caption').textContent = photo.label;
-  document.getElementById('lightbox').classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeLightbox() {
-  document.getElementById('lightbox').classList.remove('open');
-  document.body.style.overflow = '';
-}
-function navLightbox(dir) {
-  var photos = THEMES[lbTheme] ? THEMES[lbTheme].photos : [];
-  if (!photos.length) return;
-  lbIdx = ((lbIdx + dir) + photos.length) % photos.length;
-  showLightbox();
-}
-function openTheme(theme) {
-  var t = THEMES[theme];
-  if (!t || !t.photos.length) return;
-  openLightbox(theme, 0);
-}
-document.addEventListener('keydown', function(e) {
-  var lb = document.getElementById('lightbox');
-  if (!lb || !lb.classList.contains('open')) return;
-  if (e.key === 'Escape') closeLightbox();
-  if (e.key === 'ArrowLeft') navLightbox(-1);
-  if (e.key === 'ArrowRight') navLightbox(1);
-});
+  var y = document.getElementById('year');
+  if (y) { y.textContent = new Date().getFullYear(); }
+
+  // Première visite : la fenêtre apparaît d'elle-même, juste après l'affichage de la page.
+  if (!read()) { setTimeout(openModal, 700); }
+})();
 </script>
-
 </body>
 </html>
